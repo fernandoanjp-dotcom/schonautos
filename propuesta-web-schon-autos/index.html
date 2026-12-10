@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Schön Autos — Tapicería en Alcalá de Guadaíra</title>
+<meta name="description" content="Propuesta de portada para Schön Autos: tapicería de coches y motos en Alcalá de Guadaíra. Asientos, cuero, volantes, capotas y moquetas. Tel. 658 44 52 25." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f4f4f2;
+    --ink:#16130e;
+    --ink-2:#3d382e;
+    --muted:#6f6a5e;
+    --line:#e6e1d6;
+    --gold:#a67c14;
+    --gold-strong:#8a650c;
+    --gold-soft:#f3e9c8;
+    --dark:#14110c;
+    --dark-2:#1e1a13;
+    --on-dark:#f5efe0;
+    --on-dark-muted:#c9bfa6;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow: 0 12px 32px rgba(20,17,12,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12100d;
+      --bg-soft:#1a1712;
+      --ink:#f2ecdd;
+      --ink-2:#ddd5c2;
+      --muted:#a89d87;
+      --line:#2e2a22;
+      --gold:#d4a92c;
+      --gold-strong:#e8c04a;
+      --gold-soft:#2a2416;
+      --card:#1a1712;
+      --shadow: 0 12px 32px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:.95;letter-spacing:-.02em;margin:0}
+  p{margin:0}
+
+  /* ---------- Top contact bar — siempre visible ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:var(--dark);color:var(--on-dark);
+    border-bottom:3px solid var(--gold);
+  }
+  .topbar-inner{
+    max-width:1180px;margin:0 auto;padding:10px 16px;
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+  .brand-mark{
+    width:44px;height:44px;border-radius:50%;flex:0 0 44px;
+    border:2px solid var(--gold);display:grid;place-items:center;
+    font-family:"Archivo",sans-serif;font-weight:900;font-size:15px;color:var(--gold);letter-spacing:.02em;
+    background:#000;
+  }
+  .brand-text{line-height:1.05}
+  .brand-text strong{font-family:"Archivo",sans-serif;font-size:19px;letter-spacing:.01em;display:block}
+  .brand-text span{font-size:12.5px;color:var(--on-dark-muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  .top-contact{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .top-link{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    min-height:44px;padding:9px 14px;border-radius:999px;font-weight:800;font-size:15px;
+    border:1px solid rgba(245,239,224,.28);color:var(--on-dark);background:rgba(255,255,255,.06);
+  }
+  .top-link.phone{background:var(--gold);border-color:var(--gold);color:#14110c;font-size:16px}
+  .top-link:hover{filter:brightness(1.07)}
+  .top-link svg{width:18px;height:18px;flex:0 0 18px}
+  .top-link .addr-sub{display:block;font-size:11.5px;font-weight:600;color:var(--on-dark-muted);line-height:1.1}
+  .top-link.phone .addr-sub{color:#3a2f0a}
+  @media (max-width:640px){
+    .topbar-inner{padding:8px 12px;gap:8px}
+    .brand-text span{display:none}
+    .brand-text strong{font-size:17px}
+    .top-link{padding:8px 11px;font-size:14px}
+    .top-link.hide-sm{display:none}
+  }
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:22px 0 0}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border-radius:22px;overflow:hidden;background:var(--dark);color:var(--on-dark);box-shadow:var(--shadow)}
+  .hero-copy{padding:34px 32px 30px;display:flex;flex-direction:column;justify-content:center}
+  .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .hero-eyebrow::before{content:"";width:28px;height:2px;background:var(--gold);display:inline-block}
+  .hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:900;color:#fff}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero-lead{margin-top:16px;font-size:17.5px;line-height:1.6;color:var(--on-dark-muted);max-width:52ch}
+  .hero-lead strong{color:#fff}
+  .hero-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+    min-height:52px;padding:13px 20px;border-radius:999px;font-weight:800;font-size:16px;border:1px solid transparent;
+  }
+  .btn-gold{background:var(--gold);color:#14110c}
+  .btn-outline{border-color:rgba(245,239,224,.35);color:#fff;background:transparent}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-light{background:#fff;color:var(--dark);border-color:var(--line)}
+  .hero-facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)}
+  .fact strong{font-family:"Archivo",sans-serif;font-size:20px;display:block;color:#fff;line-height:1}
+  .fact span{font-size:13px;color:var(--on-dark-muted);font-weight:600}
+  .hero-media{position:relative;min-height:340px}
+  .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero-media figcaption{
+    position:absolute;left:14px;bottom:14px;background:rgba(10,9,7,.82);color:#fff;
+    padding:8px 12px;border-radius:999px;font-size:13px;font-weight:700;backdrop-filter:blur(6px);
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-copy{padding:26px 20px 22px}
+    .hero-media{min-height:260px;order:-1}
+    .hero-media img{position:relative;height:260px}
+  }
+
+  /* ---------- Quick nav ---------- */
+  .quicknav{display:flex;gap:8px;flex-wrap:wrap;padding:18px 0 2px}
+  .quicknav a{
+    text-decoration:none;font-weight:800;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center;
+    padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  }
+  .quicknav a:first-child{background:var(--gold-soft);border-color:transparent;color:var(--gold-strong)}
+
+  /* ---------- Sections ---------- */
+  section{padding:34px 0 6px}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+  .section-head h2{font-size:clamp(26px,3.4vw,36px);font-weight:900}
+  .section-head p{color:var(--muted);font-weight:600;max-width:56ch;margin-top:6px;font-size:15.5px}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:900px){.services{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.services{grid-template-columns:1fr}}
+  .service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(20,17,12,.04)}
+  .service figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft)}
+  .service figure img{width:100%;height:100%;object-fit:cover}
+  .service-body{padding:16px 18px 18px}
+  .service-body h3{font-size:20px;font-weight:800;margin-bottom:6px}
+  .service-body p{color:var(--muted);font-size:15px;line-height:1.55}
+  .service-tag{display:inline-block;margin-top:12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-strong);background:var(--gold-soft);padding:5px 9px;border-radius:999px}
+
+  /* Featured wide card */
+  .featured{margin-top:16px;display:grid;grid-template-columns:1.15fr .85fr;border-radius:var(--radius);overflow:hidden;background:var(--dark);color:var(--on-dark)}
+  .featured figure{margin:0;min-height:280px}
+  .featured figure img{width:100%;height:100%;object-fit:cover;min-height:280px}
+  .featured-body{padding:26px 24px;display:flex;flex-direction:column;justify-content:center}
+  .featured-body h3{font-size:26px;color:#fff;margin-bottom:8px}
+  .featured-body p{color:var(--on-dark-muted);font-size:15.5px}
+  .featured-body .btn{align-self:flex-start;margin-top:18px}
+  @media (max-width:760px){.featured{grid-template-columns:1fr}.featured figure img{min-height:220px;height:220px}}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+  .gallery figure{margin:0;border-radius:14px;overflow:hidden;position:relative;background:var(--bg-soft)}
+  .gallery img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}
+  .gallery figcaption{position:absolute;left:10px;bottom:10px;right:10px;background:rgba(10,9,7,.84);color:#fff;font-size:13px;font-weight:700;padding:7px 10px;border-radius:999px;text-align:center}
+
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:760px){.steps{grid-template-columns:1fr}}
+  .step{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--card)}
+  .step-num{width:38px;height:38px;border-radius:50%;background:var(--dark);color:var(--gold);display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;margin-bottom:12px}
+  @media (prefers-color-scheme: dark){.step-num{background:var(--gold);color:#14110c}}
+  .step h3{font-size:18px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:15px}
+
+  /* Contact */
+  .contact{
+    margin:34px 0 28px;background:var(--dark);color:var(--on-dark);border-radius:22px;overflow:hidden;
+    display:grid;grid-template-columns:1.1fr .9fr;
+  }
+  @media (max-width:820px){.contact{grid-template-columns:1fr}}
+  .contact-main{padding:28px 26px}
+  .contact-main h2{color:#fff;font-size:clamp(26px,3.4vw,34px);margin-bottom:10px}
+  .contact-main>p{color:var(--on-dark-muted);max-width:52ch}
+  .big-phone{display:block;margin:20px 0 6px;font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(30px,5vw,44px);color:var(--gold);text-decoration:none;line-height:1}
+  .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .contact-side{background:var(--dark-2);padding:28px 26px;border-left:1px solid rgba(255,255,255,.08)}
+  @media (max-width:820px){.contact-side{border-left:none;border-top:1px solid rgba(255,255,255,.08)}}
+  .contact-side h3{color:#fff;font-size:16px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px;font-family:"Manrope",sans-serif;font-weight:800}
+  .info-row{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.09)}
+  .info-row:first-of-type{border-top:none;padding-top:0}
+  .info-row svg{width:20px;height:20px;flex:0 0 20px;color:var(--gold);margin-top:2px}
+  .info-row strong{display:block;color:#fff;font-size:15px}
+  .info-row span, .info-row a{color:var(--on-dark-muted);font-size:14.5px;text-decoration:none}
+  .info-row a{text-decoration:underline;text-underline-offset:3px}
+
+  .proposal-note{
+    border:1px dashed var(--line);border-radius:14px;padding:16px 18px;margin-bottom:28px;
+    display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:var(--bg-soft);
+  }
+  .proposal-note p{font-size:14.5px;color:var(--ink-2);max-width:70ch}
+  .proposal-note p strong{color:var(--ink)}
+  footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--muted);font-size:13.5px}
+  footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+  footer a{font-weight:700;color:var(--ink-2)}
+
+  /* Sticky mobile call bar */
+  .mobile-call{
+    display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));z-index:60;gap:8px;
+  }
+  .mobile-call a{flex:1 1 0;min-width:0;text-align:center;min-height:52px;padding:13px 8px;font-size:15px;white-space:nowrap;overflow:hidden}
+  @media (max-width:640px){.mobile-call{display:flex} body{padding-bottom:84px}}
+</style>
+</head>
+<body>
+
+<!-- Teléfono y dirección siempre arriba, sin pasos extra -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#inicio" aria-label="Schön Autos, inicio">
+      <span class="brand-mark">SÖ</span>
+      <span class="brand-text">
+        <strong>SCHÖN AUTOS</strong>
+        <span>Tapicería · Alcalá de Guadaíra</span>
+      </span>
+    </a>
+    <nav class="top-contact" aria-label="Contacto directo">
+      <a class="top-link hide-sm" href="https://www.google.com/maps/search/?api=1&query=Sch%C3%B6n+Autos+Pol.+Polysol+Tres+Nave+18-20+41500+Alcal%C3%A1+de+Guada%C3%ADra" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Pol. Polysol Tres, Nave 18-20<span class="addr-sub">41500 Alcalá de Guadaíra · Cómo llegar →</span></span>
+      </a>
+      <a class="top-link phone" href="tel:+34658445225" aria-label="Llamar a Schön Autos al 658 44 52 25">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        658 44 52 25
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="wrap">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">Tapicero en Alcalá de Guadaíra</span>
+          <h1>Tu coche, <em>como nuevo</em> por dentro.</h1>
+          <p class="hero-lead">Tapicería completa a medida para <strong>coches, motos y vehículos especiales</strong>. Asientos, volantes, capotas, moquetas y puertas, en tela, cuero y todos los materiales. <strong>Presupuesto sin compromiso.</strong></p>
+          <div class="hero-ctas">
+            <a class="btn btn-gold" href="tel:+34658445225">📞 Llamar al 658 44 52 25</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Sch%C3%B6n+Autos+Pol.+Polysol+Tres+Nave+18-20+41500+Alcal%C3%A1+de+Guada%C3%ADra" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+          <div class="hero-facts">
+            <div class="fact"><strong>+20 años</strong><span>de oficio</span></div>
+            <div class="fact"><strong>A medida</strong><span>cada trabajo</span></div>
+            <div class="fact"><strong>Sin compromiso</strong><span>presupuesto</span></div>
+          </div>
+        </div>
+        <figure class="hero-media" style="margin:0">
+          <img src="assets/hero-cuero.jpg" alt="Asientos delanteros retapizados en cuero marrón con costuras en contraste" />
+          <figcaption>Tapizado en cuero a medida</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <nav class="quicknav" aria-label="Ir a una sección">
+      <a href="#servicios">Qué hacemos</a>
+      <a href="#trabajos">Trabajos reales</a>
+      <a href="#contacto">Horario y contacto</a>
+      <a href="https://www.schonautos.es/" target="_blank" rel="noopener">Web actual: schonautos.es ↗</a>
+    </nav>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+      <div class="section-head">
+        <div>
+          <h2>Lo que hacemos, de un vistazo</h2>
+          <p>Todo junto y ordenado: esto es lo que tapizamos en el taller, siempre a medida para cada vehículo.</p>
+        </div>
+      </div>
+
+      <div class="services">
+        <article class="service">
+          <figure><img src="assets/asientos.jpg" alt="Asientos traseros tapizados en beige y gris por Schön Autos" loading="lazy" /></figure>
+          <div class="service-body">
+            <h3>Asientos</h3>
+            <p>Retapizado completo o por piezas, reparación de espumas y costuras. Del asiento diario al interior completo.</p>
+            <span class="service-tag">Lo más pedido</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure><img src="assets/puerta-cuero.jpg" alt="Panel de puerta tapizado en cuero burdeos" loading="lazy" /></figure>
+          <div class="service-body">
+            <h3>Cuero</h3>
+            <p>Cuero para asientos, puertas, volantes y salpicaderos, con costura vista y acabados que aguantan el uso diario.</p>
+            <span class="service-tag">Tela · Cuero · Mixto</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure><img src="assets/moto-cuero.jpg" alt="Asiento de moto en cuero marrón con acolchado de rombos" loading="lazy" /></figure>
+          <div class="service-body">
+            <h3>Motos</h3>
+            <p>Asientos de moto a medida: cambio de tapizado, forma y acolchado, con materiales pensados para la intemperie.</p>
+            <span class="service-tag">También vehículos especiales</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure><img src="assets/volante.jpg" alt="Volante retapizado en cuero negro dentro de un coche" loading="lazy" /></figure>
+          <div class="service-body">
+            <h3>Volantes</h3>
+            <p>Volante desgastado o pelado, recuperado en cuero o tela con costura a mano. Se nota al primer tacto.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure><img src="assets/tela-interior.jpg" alt="Interior tapizado en tela oscura con asientos renovados" loading="lazy" /></figure>
+          <div class="service-body">
+            <h3>Telas, capotas y techos</h3>
+            <p>Telas originales y alternativas, capotas, cristal de capota, lonas y techos descolgados que vuelven a su sitio.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure><img src="assets/moqueta.jpg" alt="Moqueta de maletero renovada en negro, con el logo de Schön Autos al fondo" loading="lazy" /></figure>
+          <div class="service-body">
+            <h3>Moquetas e interior completo</h3>
+            <p>Moquetas, bandejas y tapizado integral del habitáculo cuando quieres dejar el interior entero como nuevo.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="featured">
+        <figure><img src="assets/asiento-deportivo.jpg" alt="Asiento con tapizado acolchado blanco y detalles rojos hecho en el taller" loading="lazy" /></figure>
+        <div class="featured-body">
+          <h3>¿Algo distinto? Lo hacemos a medida.</h3>
+          <p>Combinaciones de color, acolchados de rombos, cinturones a juego o un diseño que solo tienes en la cabeza. Cuéntanos qué quieres tapizar y te asesoramos para elegir material y acabado.</p>
+          <a class="btn btn-gold" href="https://wa.me/34658445225" target="_blank" rel="noopener">Pedir presupuesto por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section id="trabajos">
+      <div class="section-head">
+        <div>
+          <h2>Trabajos del taller</h2>
+          <p>Fotos de trabajos tomadas de la galería de la web actual de Schön Autos: asientos, puertas, volantes e interiores terminados en el taller.</p>
+        </div>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/asientos.jpg" alt="Asientos traseros en beige y gris" loading="lazy" /><figcaption>Asientos traseros</figcaption></figure>
+        <figure><img src="assets/puerta-cuero.jpg" alt="Puerta en cuero burdeos" loading="lazy" /><figcaption>Puerta en cuero</figcaption></figure>
+        <figure><img src="assets/volante.jpg" alt="Volante en cuero negro" loading="lazy" /><figcaption>Volante en cuero</figcaption></figure>
+        <figure><img src="assets/asiento-deportivo.jpg" alt="Asiento acolchado blanco y rojo" loading="lazy" /><figcaption>Acolchado a medida</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- CÓMO -->
+    <section>
+      <div class="section-head"><div><h2>Así de simple</h2></div></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Llamas o escribes</h3><p>Un toque en el teléfono de arriba o un WhatsApp. Nos cuentas qué quieres tapizar y en qué coche o moto.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>Presupuesto sin compromiso</h3><p>Te orientamos sobre materiales —tela, cuero o mixto— y te damos precio antes de tocar nada.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>Trabajo a medida</h3><p>Tapizamos cuidando cada detalle en el taller de Polysol Tres y te entregamos el interior renovado.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <div class="contact" id="contacto">
+      <div class="contact-main">
+        <h2>Ven a vernos o llama ahora</h2>
+        <p>Sin formularios ni pasos extra: llamada directa o visita al taller. Si prefieres, escríbenos por WhatsApp y te respondemos con el presupuesto.</p>
+        <a class="big-phone" href="tel:+34658445225">658 44 52 25</a>
+        <p style="color:var(--on-dark-muted);font-size:14px">Manuel Antequera Vargas · Schön Autos</p>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="tel:+34658445225">Llamar ahora</a>
+          <a class="btn btn-light" href="https://wa.me/34658445225" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Sch%C3%B6n+Autos+Pol.+Polysol+Tres+Nave+18-20+41500+Alcal%C3%A1+de+Guada%C3%ADra" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <aside class="contact-side">
+        <h3>Datos del taller</h3>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><strong>Dirección</strong><span>Pol. Polysol Tres, Nave 18-20<br>41500 Alcalá de Guadaíra (Sevilla)<br><a href="https://www.google.com/maps/search/?api=1&query=Sch%C3%B6n+Autos+Pol.+Polysol+Tres+Nave+18-20+41500+Alcal%C3%A1+de+Guada%C3%ADra" target="_blank" rel="noopener">Abrir en Google Maps →</a></span></div>
+        </div>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div><strong>Horario</strong><span>Lunes a jueves: 8:00–14:00 y 16:30–20:00<br>Viernes: 8:00–14:00</span></div>
+        </div>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20Z"/></svg>
+          <div><strong>Web</strong><span><a href="https://www.schonautos.es/" target="_blank" rel="noopener">www.schonautos.es</a> — enlace directo, sin pasos intermedios</span></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="proposal-note">
+      <p><strong>Propuesta de portada para Manuel:</strong> la misma información que la web actual, pero ordenada en secciones claras y cortas — servicios con fotos grandes, teléfono y dirección fijos en la cabecera y enlaces directos a llamar, WhatsApp y Maps, sin pasos intermedios.</p>
+      <a class="btn btn-dark" href="https://www.schonautos.es/" target="_blank" rel="noopener" style="min-height:44px;padding:10px 16px;font-size:14.5px">Ver la web actual ↗</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Schön Autos · Manuel Antequera Vargas · Pol. Polysol Tres, Nave 18-20, 41500 Alcalá de Guadaíra</span>
+    <span><a href="tel:+34658445225">658 44 52 25</a> · <a href="https://www.schonautos.es/" target="_blank" rel="noopener">schonautos.es</a></span>
+  </div>
+</footer>
+
+<!-- Barra de llamada en móvil -->
+<div class="mobile-call">
+  <a class="btn btn-gold" href="tel:+34658445225">📞 Llamar</a>
+  <a class="btn btn-light" href="https://wa.me/34658445225" target="_blank" rel="noopener" style="border-color:rgba(20,17,12,.25)">WhatsApp</a>
+</div>
+
+</body>
+</html>
