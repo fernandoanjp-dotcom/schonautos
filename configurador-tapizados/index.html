@@ -310,24 +310,6 @@
   @media (max-width:640px){.cfg-assistant-row{grid-template-columns:1fr}.cfg-apply{width:100%}.cfg-msg{max-width:100%}}
 
 
-  /* ---------- Verlo en tu coche ---------- */
-  .cfg-ia{margin-top:14px;background:rgba(255,255,255,.05);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:15px}
-  .cfg-ia h3{color:#fff;font-size:18px;font-weight:900}
-  .cfg-ia p{color:var(--on-dark-muted);font-size:14px;font-weight:600;line-height:1.55;margin-top:6px}
-  .cfg-privacidad{display:flex;gap:11px;align-items:flex-start;margin-top:12px;padding:12px;border:1px solid rgba(245,239,224,.25);border-radius:12px;font-size:13.5px;font-weight:700;line-height:1.5;cursor:pointer}
-  .cfg-privacidad input{width:22px;height:22px;flex:0 0 22px;accent-color:var(--gold);margin-top:1px}
-  .cfg-generar{display:flex;width:100%;align-items:center;justify-content:center;min-height:54px;margin-top:12px;border:0;border-radius:12px;background:var(--gold);color:#14110c;font:inherit;font-weight:900;cursor:pointer;padding:12px 16px}
-  .cfg-generar:disabled{opacity:.55;cursor:wait}
-  .cfg-intentos{font-size:13px!important}
-  .cfg-ia-estado{margin-top:10px;padding:11px 13px;border-radius:12px;background:rgba(0,0,0,.38);border:1px solid rgba(245,239,224,.2);color:var(--on-dark)!important}
-  .cfg-compare{position:relative;margin-top:12px;height:280px;overflow:hidden;border-radius:14px;background:#000}
-  .cfg-compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-  .cfg-compare .cfg-despues{clip-path:inset(0 0 0 50%)}
-  .cfg-compare span{position:absolute;top:10px;z-index:2;background:rgba(0,0,0,.68);color:#fff;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:800}
-  .cfg-compare .cfg-antes-tag{left:10px}.cfg-compare .cfg-despues-tag{right:10px}
-  .cfg-compare-linea{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gold);z-index:2;transform:translateX(-50%)}
-  .cfg-compare-range{width:100%;min-height:40px;accent-color:var(--gold);margin-top:6px}
-  .cfg-descargar{display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:8px;border-radius:12px;border:1px solid rgba(212,175,55,.7);color:var(--on-dark);font-weight:900;text-decoration:none;padding:11px 14px}
 
 </style>
 </head>
@@ -622,23 +604,8 @@
                 <input type="range" id="cfg-foto-zoom" min="1" max="3" step="0.05" value="1" aria-label="Zoom de tu foto">
                 <button type="button" class="cfg-photo-remove" id="cfg-foto-quitar">Quitar foto</button>
               </div>
-              <p class="cfg-note">Tu foto solo se muestra en tu navegador para que la compares y la muevas con el dedo; no se sube a ningún servidor. En esta versión no se retapiza automáticamente: el diseño de arriba es la vista orientativa y en el taller confirmamos el acabado sobre tu coche real.</p>
-              <div class="cfg-ia" id="cfg-ia">
-                <h3>Verlo en tu coche</h3>
-                <p>Sube una foto de tu interior, deja tu diseño elegido arriba y genera una vista previa sobre tu propio coche. Podrás comparar el antes y el después con un deslizador, descargar la imagen y enviarnos el diseño por WhatsApp.</p>
-                <label class="cfg-privacidad"><input type="checkbox" id="cfg-ia-privacidad"><span>Acepto que mi foto se envíe a un servicio de edición de imágenes solo para generar esta vista previa. No se guardará en la web.</span></label>
-                <button type="button" class="cfg-generar" id="cfg-ia-generar">Generar vista en mi coche</button>
-                <p class="cfg-intentos" id="cfg-ia-intentos"></p>
-                <p class="cfg-ia-estado" id="cfg-ia-estado" aria-live="polite">Esperando tu foto y tu diseño.</p>
-                <div class="cfg-compare" id="cfg-compare" hidden>
-                  <img id="cfg-antes" alt="Tu interior antes del diseño">
-                  <img id="cfg-despues" class="cfg-despues" alt="Vista previa de tu interior con el tapizado elegido">
-                  <span class="cfg-antes-tag">Antes</span><span class="cfg-despues-tag">Después</span>
-                  <div class="cfg-compare-linea" id="cfg-compare-linea"></div>
-                </div>
-                <input type="range" class="cfg-compare-range" id="cfg-compare-range" min="0" max="100" value="50" aria-label="Comparar antes y después" hidden>
-                <a class="cfg-descargar" id="cfg-ia-descargar" href="#" download="mi-tapizado-schon-autos.png" hidden>Descargar la imagen generada</a>
-              </div>
+              <p class="cfg-note">Tu foto solo se muestra en tu navegador para que la compares con tu diseño y la muevas con el dedo; no se sube a ningún servidor. El diseño de arriba es la vista orientativa y en el taller confirmamos el acabado sobre tu coche real.</p>
+
 
             </div>
 
@@ -731,10 +698,6 @@
 <script>
 (function(){
   "use strict";
-  // Endpoint del servidor de edición de imágenes. Vacío = función aún no activada.
-  // Cuando el taller despliegue el servidor, pegar aquí su URL (ver servidor-ia/README.md).
-  const IA_ENDPOINT = "";
-  const IA_INTENTOS_DIA = 3;
   var DATOS = {"Abarth":["500","595","695","124 Spider","600e"],"Aiways":["U5","U6"],"Alfa Romeo":["Giulia","Stelvio","Giulietta","Mito","Tonale","Junior","159","147","156","GT","Brera","Spider","4C"],"Alpine":["A110","A290"],"Aston Martin":["DB11","DB12","DBX","Vantage","Vanquish","DBS","Rapide"],"Audi":["A1","A3","A4","A5","A6","A7","A8","Q2","Q3","Q4 e-tron","Q5","Q6 e-tron","Q7","Q8","TT","R8","e-tron GT","S3","S4","S5","S6","S7","S8","RS3","RS4","RS5","RS6","RS7"],"Bentley":["Bentayga","Continental GT","Flying Spur","Mulsanne"],"BMW":["Serie 1","Serie 2","Serie 3","Serie 4","Serie 5","Serie 6","Serie 7","Serie 8","X1","X2","X3","X4","X5","X6","X7","XM","Z4","i3","i4","i5","i7","iX","iX1","iX2","M2","M3","M4","M5","M8"],"BYD":["Atto 3","Dolphin","Dolphin Surf","Seal","Seal U","Sealion 7","Han","Tang"],"Cadillac":["Escalade","CT4","CT5","XT4","XT5","XT6","Lyriq"],"Chevrolet":["Aveo","Cruze","Camaro","Corvette","Trax","Equinox","Blazer","Tahoe","Spark","Malibu","Orlando","Captiva"],"Chrysler":["300C","Grand Voyager","PT Cruiser","Neon","Crossfire"],"Citroën":["C1","C2","C3","C4","C5","C6","C8","C3 Aircross","C5 Aircross","C4 Picasso","Grand C4 Picasso","Berlingo","SpaceTourer","Jumpy","Jumper","Xsara","Xantia","Saxo","ë-C3","ë-C4"],"Cupra":["León","Formentor","Ateca","Born","Tavascan","Terramar"],"Dacia":["Sandero","Logan","Duster","Jogger","Spring","Bigster","Lodgy","Dokker"],"Dodge":["Charger","Challenger","Durango","Journey","Caliber","Nitro"],"DS":["DS 3","DS 4","DS 7","DS 9"],"Ebro":["S700","S800"],"Ferrari":["Roma","Portofino","296 GTB","296 GTS","SF90 Stradale","812 Superfast","Purosangue","F8 Tributo","488 GTB","458 Italia","California"],"Fiat":["500","500X","500L","600","Panda","Grande Panda","Tipo","124 Spider","Doblò","Scudo","Ducato","Punto","Bravo","Stilo","Multipla","Uno","Croma","Fiorino","Qubo"],"Ford":["Fiesta","Focus","Mondeo","Kuga","Puma","Mustang","Mustang Mach-E","Explorer","Edge","EcoSport","Galaxy","S-Max","C-Max","B-Max","Ka","Ka+","Tourneo Connect","Transit Connect","Transit Custom","Ranger","Bronco","Capri","Escort","Sierra"],"Genesis":["G70","G80","GV60","GV70","GV80"],"Honda":["Civic","Jazz","CR-V","HR-V","ZR-V","Honda e","e:Ny1","Accord","CR-Z","Insight","Legend","Integra","S2000","NSX","Prelude"],"Hyundai":["i10","i20","i30","i40","Elantra","Sonata","Tucson","Santa Fe","Kona","Bayon","IONIQ","IONIQ 5","IONIQ 6","IONIQ 9","Inster","Veloster","ix20","ix35","Getz","Accent","Coupé","Terracan","Staria"],"Infiniti":["Q30","Q50","Q60","Q70","QX30","QX50","QX60","QX70","QX80"],"Isuzu":["D-Max","Trooper","Rodeo"],"Jaecoo":["Jaecoo 7"],"Jaguar":["XE","XF","XJ","E-Pace","F-Pace","I-Pace","F-Type","XK","X-Type","S-Type"],"Jeep":["Renegade","Compass","Cherokee","Grand Cherokee","Wrangler","Gladiator","Avenger","Wagoneer","Commander","Patriot"],"KGM":["Tivoli","Korando","Torres","Rexton","Musso","Actyon"],"Kia":["Picanto","Rio","Ceed","Proceed","XCeed","Stonic","Niro","Sportage","Sorento","EV3","EV4","EV6","EV9","Stinger","Optima","Cerato","Carens","Carnival","Soul","Venga","PV5"],"Lamborghini":["Huracán","Revuelto","Urus","Temerario","Aventador","Gallardo","Murciélago"],"Lancia":["Ypsilon","Delta","Musa","Thema","Voyager","Phedra","Kappa","Lybra"],"Land Rover":["Defender","Discovery","Discovery Sport","Range Rover","Range Rover Sport","Range Rover Evoque","Range Rover Velar","Freelander"],"Leapmotor":["T03","C10","B10"],"Lexus":["CT","IS","ES","GS","LS","UX","NX","RX","RZ","LBX","LC","RC","SC"],"Lotus":["Emira","Eletre","Emeya","Evija","Elise","Exige","Evora"],"Lynk & Co":["01","02"],"Maserati":["Ghibli","Quattroporte","Levante","Grecale","GranTurismo","GranCabrio","MC20"],"Mazda":["Mazda2","Mazda3","Mazda6","MX-5","MX-30","CX-3","CX-30","CX-5","CX-60","CX-80","RX-8","626","323","Premacy","MPV","BT-50"],"McLaren":["570S","720S","750S","Artura","GT","765LT","P1"],"Mercedes-Benz":["Clase A","Clase B","Clase C","Clase E","Clase S","CLA","CLS","GLA","GLB","GLC","GLE","GLS","Clase G","SL","SLC","AMG GT","Clase V","Vito","Viano","EQA","EQB","EQE","EQS","Sprinter","CLK","SLK","ML","GL","GLK"],"MG":["MG3","MG4","MG5","ZS","HS","Marvel R","Cyberster"],"Mini":["Cooper","Clubman","Countryman","Aceman","Cabrio","Paceman","Coupé","Roadster","One"],"Mitsubishi":["ASX","Outlander","Eclipse Cross","Colt","Space Star","Montero","Montero Sport","L200","Lancer","Galant","Carisma","Eclipse","3000GT","Grandis"],"NIO":["ET5","ET7","EL6","EL8"],"Nissan":["Micra","Note","Juke","Qashqai","X-Trail","Ariya","Leaf","370Z","350Z","GT-R","Primera","Almera","Tiida","Pulsar","Pathfinder","Navara","Terrano","Patrol","Murano","Cube","Pixo","NV200","Townstar","Interstar","Primastar"],"Omoda":["Omoda 5"],"Opel":["Corsa","Astra","Insignia","Mokka","Crossland","Grandland","Zafira","Meriva","Adam","Agila","Antara","Combo","Vivaro","Movano","Frontera","Omega","Vectra","Tigra","Calibra","GT","Ampera","Signum"],"Peugeot":["106","107","108","205","206","207","208","306","307","308","406","407","408","508","607","2008","3008","5008","Partner","Rifter","Traveller","Expert","Boxer","RCZ","1007","4007","4008","Bipper"],"Polestar":["Polestar 2","Polestar 3","Polestar 4"],"Porsche":["911","718 Boxster","718 Cayman","Panamera","Macan","Cayenne","Taycan","918 Spyder","Carrera GT","944","928","968"],"Renault":["Clio","Mégane","Scénic","Grand Scénic","Captur","Kadjar","Koleos","Austral","Rafale","Arkana","Twingo","Zoe","Megane E-Tech","Scenic E-Tech","R5 E-Tech","R4 E-Tech","Kangoo","Trafic","Master","Express","Talisman","Latitude","Laguna","Fluence","Modus","Wind","Espace","Vel Satis","Avantime","Alaskan"],"Rolls-Royce":["Ghost","Phantom","Cullinan","Wraith","Dawn","Spectre"],"Saab":["9-3","9-5","900","9000","9-3X"],"Seat":["Ibiza","León","Arona","Ateca","Tarraco","Toledo","Altea","Alhambra","Mii","Exeo","Córdoba","Arosa","600","127","124","Ronda","Málaga","Marbella","Terra","Inca"],"Skoda":["Fabia","Octavia","Superb","Kamiq","Karoq","Kodiaq","Elroq","Enyaq","Scala","Rapid","Roomster","Yeti","Citigo","Felicia","Favorit"],"Smart":["Fortwo","Forfour","#1","#3","#5","Roadster"],"SsangYong":["Tivoli","Korando","Rexton","Musso","Rodius","Actyon","Kyron","Chairman"],"Subaru":["Impreza","Legacy","Outback","Forester","XV","Crosstrek","BRZ","WRX","Levorg","Solterra","Tribeca","Justy"],"Suzuki":["Swift","Vitara","S-Cross","Ignis","Jimny","Baleno","Across","Swace","Alto","Splash","SX4","Grand Vitara","Kizashi","Liana","Wagon R","Samurai","e Vitara"],"Tesla":["Model 3","Model Y","Model S","Model X","Cybertruck","Roadster"],"Toyota":["Aygo","Aygo X","Yaris","Yaris Cross","Corolla","Corolla Cross","C-HR","RAV4","Highlander","Land Cruiser","Land Cruiser Prado","Hilux","Camry","Prius","Mirai","GR86","GR Supra","GR Yaris","bZ4X","Proace","Proace City","Avensis","Auris","Verso","Urban Cruiser","iQ","MR2","Celica","Supra"],"Volkswagen":["Polo","Golf","Golf Plus","Golf Sportsvan","Passat","Arteon","T-Roc","T-Cross","Taigo","Tiguan","Touareg","Touran","Sharan","Up!","ID.3","ID.4","ID.5","ID.7","ID. Buzz","Caddy","Transporter","Multivan","California","Amarok","Beetle","Scirocco","Eos","Jetta","Bora","Vento","Corrado","CC","Phaeton"],"Volvo":["XC40","XC60","XC90","C40","EC40","EX30","EX40","EX90","S60","S90","V40","V60","V90","C30","C70","S40","S80","V50","V70","XC70","850","940","240","PV544"],"XPeng":["G6","G9","P7"],"Zeekr":["001","X","7X"]};
   var COLORES={"Negro":"#1b1b1e","Gris antracita":"#3c4046","Beige":"#d8c3a0","Marrón coñac":"#8a4b21","Rojo burdeos":"#6e1423","Azul marino":"#1d2f52","Blanco roto":"#efe9dc","Verde botella":"#17452f"};
   var HILOS={"Dorado":"#d4a92c","Rojo":"#c0272d","Blanco":"#f5f2ea","Negro":"#151515","Azul":"#2b5ea7"};
@@ -892,18 +855,6 @@
     };
   }
 
-  function construirPromptIA(c,idea){
-    var vehiculo=((c.marca+" "+c.modelo).trim()||"the car in the photo")+(c.anio?" ("+c.anio+")":"");
-    var prompt="Edit only the upholstery in this photo of a car interior ("+vehiculo+"). "+
-      "Reupholster the "+c.parte+" in "+c.material+", main colour "+c.color1+", centre/contrast colour "+c.color2+
-      ", stitching pattern "+c.patron+", thread colour "+c.hilo+
-      (c.extras&&c.extras.length?(", with these extras: "+c.extras.join(", ")):"")+". "+
-      "Keep exactly the same car interior, dashboard, steering wheel shape, seats shape, camera angle, framing and lighting. "+
-      "Do not change the car model, do not add people, text, logos or watermarks. Photorealistic result, like a professional upholstery workshop finish.";
-    if(idea) prompt+=" Client wishes in their own words: "+String(idea).slice(0,500);
-    return prompt;
-  }
-
   function construirWhatsApp(c){
     var lineas=["Hola Manuel, he diseñado mi tapizado en la web de Schön Autos y quiero presupuesto sin compromiso.",
       "Vehículo: "+((c.marca+" "+c.modelo).trim()||"sin indicar")+(c.anio?" ("+c.anio+")":""),
@@ -919,7 +870,7 @@
   }
 
   if(typeof module!=="undefined"&&module.exports){
-    module.exports={DATOS:DATOS,normalizar:normalizar,parsearIdea:parsearIdea,vistaParaAngulo:vistaParaAngulo,construirWhatsApp:construirWhatsApp,construirPromptIA:construirPromptIA,IA_ENDPOINT:IA_ENDPOINT,IA_INTENTOS_DIA:IA_INTENTOS_DIA};
+    module.exports={DATOS:DATOS,normalizar:normalizar,parsearIdea:parsearIdea,vistaParaAngulo:vistaParaAngulo,construirWhatsApp:construirWhatsApp};
   }
   if(typeof document==="undefined") return;
 
@@ -1147,92 +1098,6 @@
     el("cfg-foto-vista").hidden=true;el("cfg-foto-tools").hidden=true;
   });
 
-
-  // ---------- Verlo en tu coche (edición de imagen en servidor) ----------
-  var iaFotoDataUrl=null,iaFotoMime="";
-  function iaIntentosHoy(){
-    try{
-      var hoy=new Date().toISOString().slice(0,10);
-      var guardado=JSON.parse(localStorage.getItem("cfg-ia-intentos")||"{}");
-      return guardado.fecha===hoy?(guardado.n||0):0;
-    }catch(e){return 0;}
-  }
-  function iaRegistrarIntento(){
-    try{
-      var hoy=new Date().toISOString().slice(0,10);
-      localStorage.setItem("cfg-ia-intentos",JSON.stringify({fecha:hoy,n:iaIntentosHoy()+1}));
-    }catch(e){}
-    iaPintarIntentos();
-  }
-  function iaPintarIntentos(){
-    var quedan=Math.max(0,IA_INTENTOS_DIA-iaIntentosHoy());
-    el("cfg-ia-intentos").textContent="Intentos gratuitos hoy en este dispositivo: te quedan "+quedan+" de "+IA_INTENTOS_DIA+" (límite orientativo de salvaguarda).";
-  }
-  function iaEstado(texto){el("cfg-ia-estado").textContent=texto;}
-  el("cfg-foto").addEventListener("change",function(e){
-    var file=e.target.files&&e.target.files[0];
-    if(!file){iaFotoDataUrl=null;return;}
-    iaFotoMime=file.type||"image/jpeg";
-    var lector=new FileReader();
-    lector.onload=function(){iaFotoDataUrl=lector.result;iaEstado("Foto lista. Revisa tu diseño, acepta el aviso y pulsa «Generar vista en mi coche».");};
-    lector.readAsDataURL(file);
-  });
-  el("cfg-compare-range").addEventListener("input",function(e){
-    var v=Number(e.target.value);
-    el("cfg-despues").style.clipPath="inset(0 0 0 "+v+"%)";
-    el("cfg-compare-linea").style.left=v+"%";
-  });
-  el("cfg-ia-generar").addEventListener("click",function(){
-    var boton=el("cfg-ia-generar");
-    if(!iaFotoDataUrl){iaEstado("Primero sube una foto de tu interior con el botón de arriba.");return;}
-    if(!el("cfg-ia-privacidad").checked){iaEstado("Acepta el aviso de privacidad para poder enviar tu foto al servicio de edición.");return;}
-    if(!IA_ENDPOINT){
-      iaEstado("Esta función se activará en breve en el taller. Mientras tanto, envía tu diseño por WhatsApp con el botón verde y te lo preparamos nosotros.");
-      return;
-    }
-    if(iaIntentosHoy()>=IA_INTENTOS_DIA){
-      iaEstado("Has llegado al límite de intentos gratuitos de hoy en este dispositivo. Envíanos tu diseño por WhatsApp y lo vemos en el taller.");
-      return;
-    }
-    var config=obtenerConfiguracion();
-    var idea=el("cfg-idea").value.trim();
-    boton.disabled=true;
-    iaEstado("Generando la vista en tu coche… puede tardar unos segundos.");
-    iaRegistrarIntento();
-    // Contrato con el servidor: JSON {imageBase64, mimeType, config, prompt}
-    // Respuesta esperada: {imageUrl} o {imageBase64, mimeType}
-    fetch(IA_ENDPOINT,{
-      method:"POST",
-      headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({
-        imageBase64:String(iaFotoDataUrl).split(",")[1]||"",
-        mimeType:iaFotoMime,
-        config:config,
-        prompt:construirPromptIA(config,idea)
-      })
-    }).then(function(res){
-      return res.json().then(function(data){
-        if(!res.ok) throw new Error((data&&data.error)||"El servicio no ha podido generar la imagen.");
-        return data;
-      });
-    }).then(function(data){
-      var src=data.imageUrl||(data.imageBase64?("data:"+(data.mimeType||"image/png")+";base64,"+data.imageBase64):"");
-      if(!src) throw new Error("El servicio no ha devuelto ninguna imagen.");
-      el("cfg-antes").src=iaFotoDataUrl;
-      el("cfg-despues").src=src;
-      el("cfg-compare").hidden=false;
-      el("cfg-compare-range").hidden=false;
-      el("cfg-compare-range").value="50";
-      el("cfg-despues").style.clipPath="inset(0 0 0 50%)";
-      el("cfg-compare-linea").style.left="50%";
-      var descargar=el("cfg-ia-descargar");
-      descargar.href=src;descargar.hidden=false;
-      iaEstado("Listo. Mueve el deslizador para comparar el antes y el después. Si te gusta, descárgala o envíanos tu diseño por WhatsApp.");
-    }).catch(function(err){
-      iaEstado("No se ha podido generar: "+err.message+" Puedes reintentarlo o enviarnos tu diseño por WhatsApp.");
-    }).then(function(){boton.disabled=false;});
-  });
-  iaPintarIntentos();
 
   refrescarOtros();
   aplicarGiro(0);
