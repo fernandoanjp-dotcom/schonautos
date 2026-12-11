@@ -228,6 +228,50 @@
   }
   .mobile-call a{flex:1 1 0;min-width:0;text-align:center;min-height:52px;padding:13px 8px;font-size:15px;white-space:nowrap;overflow:hidden}
   @media (max-width:640px){.mobile-call{display:flex} body{padding-bottom:84px}}
+
+  /* ---------- Configurador de tapizados ---------- */
+  .cfg{background:var(--dark);color:var(--on-dark);border-radius:22px;padding:26px 24px;box-shadow:var(--shadow)}
+  .cfg h2{color:#fff;font-size:clamp(26px,3.4vw,36px);font-weight:900}
+  .cfg-intro{color:var(--on-dark-muted);font-weight:600;max-width:62ch;margin-top:8px;font-size:15.5px}
+  .cfg-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:22px;margin-top:20px;align-items:start}
+  .cfg-preview{position:sticky;top:86px;background:#0d0b08;border:1px solid rgba(212,175,55,.35);border-radius:18px;padding:14px}
+  .cfg-preview svg{width:100%;height:auto;display:block;border-radius:12px}
+  .cfg-summary{margin-top:12px;font-size:14.5px;line-height:1.55;color:var(--on-dark)}
+  .cfg-summary strong{color:var(--gold)}
+  .cfg-wa{display:flex;width:100%;margin-top:14px;background:#25d366;color:#0b2e1a}
+  .cfg-note{margin-top:12px;font-size:13px;color:var(--on-dark-muted);line-height:1.5}
+  .cfg-form{display:grid;gap:16px}
+  .cfg-row{display:grid;grid-template-columns:1.2fr 1.2fr .7fr;gap:10px}
+  .cfg-field label{display:block;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  .cfg-field input{width:100%;min-height:48px;padding:11px 13px;border-radius:12px;border:1px solid rgba(245,239,224,.3);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-weight:600}
+  .cfg-field input::placeholder{color:rgba(245,239,224,.45)}
+  .cfg-field input:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .cfg fieldset{border:0;margin:0;padding:0;min-width:0}
+  .cfg legend{font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;padding:0}
+  .cfg-pills{display:flex;flex-wrap:wrap;gap:8px}
+  .cfg-pill{position:relative}
+  .cfg-pill input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+  .cfg-pill span{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 14px;border-radius:999px;border:1px solid rgba(245,239,224,.3);font-weight:700;font-size:14.5px;color:var(--on-dark);cursor:pointer;background:rgba(255,255,255,.05)}
+  .cfg-pill input:checked+span{background:var(--gold);border-color:var(--gold);color:#14110c}
+  .cfg-pill input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+  .cfg-swatches{display:flex;flex-wrap:wrap;gap:8px}
+  .cfg-swatch{position:relative}
+  .cfg-swatch input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+  .cfg-swatch span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:7px 12px 7px 8px;border-radius:999px;border:1px solid rgba(245,239,224,.3);font-weight:700;font-size:13.5px;color:var(--on-dark);cursor:pointer;background:rgba(255,255,255,.05)}
+  .cfg-swatch i{width:26px;height:26px;border-radius:50%;flex:0 0 26px;border:2px solid rgba(255,255,255,.55);box-shadow:inset 0 -6px 10px rgba(0,0,0,.35),inset 0 5px 8px rgba(255,255,255,.22)}
+  .cfg-swatch input:checked+span{border-color:var(--gold);background:rgba(212,175,55,.18);box-shadow:0 0 0 1px var(--gold)}
+  .cfg-swatch input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+  .cfg-extras{display:grid;gap:8px}
+  .cfg-extra{display:flex;align-items:center;gap:11px;min-height:48px;padding:10px 14px;border:1px solid rgba(245,239,224,.25);border-radius:12px;font-weight:700;font-size:14.5px;cursor:pointer;background:rgba(255,255,255,.05)}
+  .cfg-extra input{width:22px;height:22px;flex:0 0 22px;accent-color:var(--gold)}
+  @media (max-width:900px){
+    .cfg{padding:22px 16px}
+    .cfg-grid{grid-template-columns:1fr;gap:16px}
+    .cfg-preview{position:static;padding:10px}
+    .cfg-preview svg{max-height:300px}
+    .cfg-summary{font-size:13.5px}
+  }
+  @media (max-width:560px){.cfg-row{grid-template-columns:1fr 1fr}.cfg-row .cfg-field:last-child{grid-column:span 2}}
 </style>
 </head>
 <body>
@@ -268,6 +312,7 @@
           <div class="hero-ctas">
             <a class="btn btn-gold" href="tel:+34658445225">📞 Llamar al 658 44 52 25</a>
             <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Sch%C3%B6n+Autos+Pol.+Polysol+Tres+Nave+18-20+41500+Alcal%C3%A1+de+Guada%C3%ADra" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn-outline" href="#configurador">Diseña tu tapizado</a>
           </div>
           <div class="hero-facts">
             <div class="fact"><strong>+20 años</strong><span>de oficio</span></div>
@@ -297,6 +342,7 @@
     <nav class="quicknav" aria-label="Ir a una sección">
       <a href="#servicios">Qué hacemos</a>
       <a href="#trabajos">Trabajos reales</a>
+      <a href="#configurador">Diseña tu tapizado</a>
       <a href="#contacto">Horario y contacto</a>
       <a href="https://www.schonautos.es/" target="_blank" rel="noopener">Web actual: schonautos.es ↗</a>
     </nav>
@@ -385,6 +431,123 @@
 </div>
     </section>
 
+
+    <!-- CONFIGURADOR -->
+    <section id="configurador">
+      <div class="cfg">
+        <h2>Diseña tu tapizado</h2>
+        <p class="cfg-intro">Pon tu marca y modelo, elige material, colores y costura, y mira al instante cómo quedaría. Cuando te guste, envíanos tu diseño por WhatsApp y te damos presupuesto sin compromiso.</p>
+        <div class="cfg-grid">
+          <div class="cfg-preview">
+            <svg id="cfg-svg" viewBox="0 0 560 360" role="img" aria-label="Vista previa orientativa del tapizado elegido">
+              <defs>
+                <linearGradient id="cfg-fondo" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2a251c"/><stop offset="1" stop-color="#100e0a"/>
+                </linearGradient>
+                <linearGradient id="cfg-brillo" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".20"/><stop offset=".45" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".22"/>
+                </linearGradient>
+                <pattern id="cfg-pat-rombos" width="34" height="34" patternUnits="userSpaceOnUse">
+                  <path class="cfg-pat-linea" d="M17 0 L34 17 L17 34 L0 17 Z" fill="none" stroke="#d4a92c" stroke-width="1.6" stroke-dasharray="4 3"/>
+                </pattern>
+                <pattern id="cfg-pat-lineas" width="22" height="10" patternUnits="userSpaceOnUse">
+                  <path class="cfg-pat-linea" d="M11 0 V10" fill="none" stroke="#d4a92c" stroke-width="1.6" stroke-dasharray="4 3"/>
+                </pattern>
+                <pattern id="cfg-pat-panal" width="36" height="31" patternUnits="userSpaceOnUse">
+                  <path class="cfg-pat-linea" d="M9 0 L27 0 L36 15.5 L27 31 L9 31 L0 15.5 Z M-9 15.5 L0 15.5 M36 15.5 L45 15.5" fill="none" stroke="#d4a92c" stroke-width="1.5" stroke-dasharray="4 3"/>
+                </pattern>
+                <pattern id="cfg-tex-puntos" width="9" height="9" patternUnits="userSpaceOnUse">
+                  <circle cx="4.5" cy="4.5" r="1.5" fill="#000" fill-opacity=".38"/>
+                </pattern>
+                <pattern id="cfg-tex-tela" width="6" height="6" patternUnits="userSpaceOnUse">
+                  <path d="M0 3 H6 M3 0 V6" stroke="#000" stroke-opacity=".16" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="560" height="360" fill="url(#cfg-fondo)"/>
+              <g id="pv-coche">
+                <path id="pv-techo" d="M28 14 H532 Q546 14 546 30 V52 H14 V30 Q14 14 28 14 Z" fill="#3c4046"/>
+                <path d="M14 52 H546 V92 Q420 66 280 66 Q140 66 14 92 Z" fill="#1c1913"/>
+                <g id="pv-puerta">
+                  <path d="M486 96 H540 Q550 96 550 108 V292 Q550 304 538 304 H492 Q482 304 484 292 L490 150 Q492 108 486 96 Z" class="pv-main" fill="#1b1b1e"/>
+                  <path d="M498 128 H538 V236 H500 Q496 180 498 128 Z" class="pv-center" fill="#8a4b21"/>
+                  <path d="M498 128 H538 V236 H500 Q496 180 498 128 Z" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                  <rect x="502" y="152" width="34" height="9" rx="4.5" fill="#0d0b08" opacity=".75"/>
+                </g>
+                <g class="pv-asiento" transform="translate(52,0)">
+                  <rect x="42" y="70" width="86" height="52" rx="16" class="pv-main" fill="#1b1b1e"/>
+                  <rect x="42" y="70" width="86" height="52" rx="16" fill="url(#cfg-brillo)"/>
+                  <text class="pv-bordado" x="85" y="101" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="13" fill="#d4a92c" style="display:none"></text>
+                  <path d="M28 132 Q28 118 46 118 H124 Q142 118 142 132 L150 252 Q151 270 134 270 H36 Q19 270 20 252 Z" class="pv-main" fill="#1b1b1e"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-center" fill="#8a4b21"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-textura" fill="none"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-costura" fill="none" stroke="#d4a92c" stroke-width="2" stroke-dasharray="5 4"/>
+                  <path d="M28 132 Q28 118 46 118 H124 Q142 118 142 132 L150 252 Q151 270 134 270 H36 Q19 270 20 252 Z" fill="url(#cfg-brillo)" class="pv-brillo"/>
+                  <path d="M14 276 Q14 262 32 262 H138 Q156 262 156 276 L160 300 Q161 314 146 314 H24 Q9 314 10 300 Z" class="pv-main" fill="#1b1b1e"/>
+                  <path d="M38 270 H132 L136 306 H34 Z" class="pv-center" fill="#8a4b21"/>
+                  <path d="M38 270 H132 L136 306 H34 Z" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                  <path d="M38 270 H132 L136 306 H34 Z" class="pv-textura" fill="none"/>
+                </g>
+                <g class="pv-asiento" transform="translate(262,0)">
+                  <rect x="42" y="70" width="86" height="52" rx="16" class="pv-main" fill="#1b1b1e"/>
+                  <rect x="42" y="70" width="86" height="52" rx="16" fill="url(#cfg-brillo)"/>
+                  <text class="pv-bordado" x="85" y="101" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="13" fill="#d4a92c" style="display:none"></text>
+                  <path d="M28 132 Q28 118 46 118 H124 Q142 118 142 132 L150 252 Q151 270 134 270 H36 Q19 270 20 252 Z" class="pv-main" fill="#1b1b1e"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-center" fill="#8a4b21"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-textura" fill="none"/>
+                  <path d="M52 136 H118 L124 252 H46 Z" class="pv-costura" fill="none" stroke="#d4a92c" stroke-width="2" stroke-dasharray="5 4"/>
+                  <path d="M28 132 Q28 118 46 118 H124 Q142 118 142 132 L150 252 Q151 270 134 270 H36 Q19 270 20 252 Z" fill="url(#cfg-brillo)" class="pv-brillo"/>
+                  <path d="M14 276 Q14 262 32 262 H138 Q156 262 156 276 L160 300 Q161 314 146 314 H24 Q9 314 10 300 Z" class="pv-main" fill="#1b1b1e"/>
+                  <path d="M38 270 H132 L136 306 H34 Z" class="pv-center" fill="#8a4b21"/>
+                  <path d="M38 270 H132 L136 306 H34 Z" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                  <path d="M38 270 H132 L136 306 H34 Z" class="pv-textura" fill="none"/>
+                </g>
+                <g id="pv-volante">
+                  <circle cx="138" cy="238" r="56" fill="none" class="pv-volante-aro" stroke="#1b1b1e" stroke-width="17"/>
+                  <circle cx="138" cy="238" r="56" fill="none" class="pv-costura" stroke="#d4a92c" stroke-width="2" stroke-dasharray="5 4"/>
+                  <path d="M138 238 L92 262 M138 238 L184 262 M138 238 V292" stroke="#14110c" stroke-width="13" stroke-linecap="round"/>
+                  <circle cx="138" cy="238" r="19" fill="#14110c" stroke="#d4a92c" stroke-width="2"/>
+                </g>
+              </g>
+              <g id="pv-moto" style="display:none">
+                <path d="M60 262 Q180 236 300 240 L452 222 Q506 216 512 240 Q516 262 478 272 L150 292 Q74 294 58 278 Q50 268 60 262 Z" class="pv-main" fill="#1b1b1e"/>
+                <path d="M96 254 Q210 234 316 238 L438 226 Q470 223 472 238 Q473 252 440 257 L170 276 Q108 278 96 264 Z" class="pv-center" fill="#8a4b21"/>
+                <path d="M96 254 Q210 234 316 238 L438 226 Q470 223 472 238 Q473 252 440 257 L170 276 Q108 278 96 264 Z" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                <path d="M96 254 Q210 234 316 238 L438 226 Q470 223 472 238 Q473 252 440 257 L170 276 Q108 278 96 264 Z" class="pv-textura" fill="none"/>
+                <path d="M96 254 Q210 234 316 238 L438 226 Q470 223 472 238 Q473 252 440 257 L170 276 Q108 278 96 264 Z" class="pv-costura" fill="none" stroke="#d4a92c" stroke-width="2" stroke-dasharray="5 4"/>
+                <path d="M120 292 L170 330 M430 282 L392 330" stroke="#14110c" stroke-width="12" stroke-linecap="round"/>
+                <text class="pv-bordado" x="285" y="196" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#d4a92c" style="display:none"></text>
+              </g>
+              <rect x="130" y="322" width="300" height="30" rx="15" fill="#000" stroke="#d4a92c"/>
+              <text id="pv-placa" x="280" y="342" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#f5efe0">Tu coche</text>
+            </svg>
+            <p class="cfg-summary" id="cfg-resumen" aria-live="polite"></p>
+            <a class="btn cfg-wa" id="cfg-wa" href="https://wa.me/34658445225" target="_blank" rel="noopener">Enviar mi diseño por WhatsApp</a>
+            <p class="cfg-note">Vista orientativa para hacerte una idea del resultado. El acabado final se confirma en el taller según tu coche y el material elegido.</p>
+          </div>
+          <form class="cfg-form" id="cfg-form">
+            <div class="cfg-row">
+              <div class="cfg-field"><label for="cfg-marca">Marca</label><input id="cfg-marca" list="cfg-marcas" placeholder="Ej. Seat" autocomplete="off"><datalist id="cfg-marcas"><option value="Seat"></option><option value="Volkswagen"></option><option value="Renault"></option><option value="Peugeot"></option><option value="Citroën"></option><option value="Dacia"></option><option value="Ford"></option><option value="Opel"></option><option value="Toyota"></option><option value="Hyundai"></option><option value="Kia"></option><option value="Nissan"></option><option value="Fiat"></option><option value="BMW"></option><option value="Mercedes-Benz"></option><option value="Audi"></option><option value="Mini"></option><option value="Alfa Romeo"></option><option value="Land Rover"></option><option value="Porsche"></option><option value="Skoda"></option><option value="Honda"></option><option value="Mazda"></option><option value="Volvo"></option><option value="Jeep"></option><option value="Suzuki"></option><option value="Mitsubishi"></option><option value="Cupra"></option><option value="Tesla"></option></datalist></div>
+              <div class="cfg-field"><label for="cfg-modelo">Modelo</label><input id="cfg-modelo" placeholder="Ej. León" autocomplete="off"></div>
+              <div class="cfg-field"><label for="cfg-anio">Año (opcional)</label><input id="cfg-anio" type="number" min="1950" max="2035" inputmode="numeric" placeholder="Ej. 2019"></div>
+            </div>
+            <fieldset><legend>Qué quieres tapizar</legend><div class="cfg-pills"><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Asientos completos" checked><span>Asientos completos</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Asientos delanteros"><span>Asientos delanteros</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Volante"><span>Volante</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Paneles de puerta"><span>Paneles de puerta</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Techo"><span>Techo</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Asiento de moto"><span>Asiento de moto</span></label></div></fieldset>
+            <fieldset><legend>Material</legend><div class="cfg-pills"><label class="cfg-pill"><input type="radio" name="cfg-material" value="Cuero natural" checked><span>Cuero natural</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Polipiel"><span>Polipiel</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Alcántara / microfibra"><span>Alcántara / microfibra</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Tela"><span>Tela</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Cuero perforado"><span>Cuero perforado</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Combinado cuero + alcántara"><span>Combinado cuero + alcántara</span></label></div></fieldset>
+            <fieldset><legend>Color principal</legend><div class="cfg-swatches"><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Negro" checked><span><i style="background:#1b1b1e"></i>Negro</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Gris antracita"><span><i style="background:#3c4046"></i>Gris antracita</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Beige"><span><i style="background:#d8c3a0"></i>Beige</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Marrón coñac"><span><i style="background:#8a4b21"></i>Marrón coñac</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Rojo burdeos"><span><i style="background:#6e1423"></i>Rojo burdeos</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Azul marino"><span><i style="background:#1d2f52"></i>Azul marino</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Blanco roto"><span><i style="background:#efe9dc"></i>Blanco roto</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color1" value="Verde botella"><span><i style="background:#17452f"></i>Verde botella</span></label></div></fieldset>
+            <fieldset><legend>Color del centro / contraste</legend><div class="cfg-swatches"><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Negro"><span><i style="background:#1b1b1e"></i>Negro</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Gris antracita"><span><i style="background:#3c4046"></i>Gris antracita</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Beige"><span><i style="background:#d8c3a0"></i>Beige</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Marrón coñac" checked><span><i style="background:#8a4b21"></i>Marrón coñac</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Rojo burdeos"><span><i style="background:#6e1423"></i>Rojo burdeos</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Azul marino"><span><i style="background:#1d2f52"></i>Azul marino</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Blanco roto"><span><i style="background:#efe9dc"></i>Blanco roto</span></label><label class="cfg-swatch"><input type="radio" name="cfg-color2" value="Verde botella"><span><i style="background:#17452f"></i>Verde botella</span></label></div></fieldset>
+            <fieldset><legend>Patrón de costura</legend><div class="cfg-pills"><label class="cfg-pill"><input type="radio" name="cfg-patron" value="Liso"><span>Liso</span></label><label class="cfg-pill"><input type="radio" name="cfg-patron" value="Rombos" checked><span>Rombos</span></label><label class="cfg-pill"><input type="radio" name="cfg-patron" value="Líneas verticales"><span>Líneas verticales</span></label><label class="cfg-pill"><input type="radio" name="cfg-patron" value="Panal"><span>Panal</span></label></div></fieldset>
+            <fieldset><legend>Color de hilo</legend><div class="cfg-swatches"><label class="cfg-swatch"><input type="radio" name="cfg-hilo" value="Dorado" checked><span><i style="background:#d4a92c"></i>Dorado</span></label><label class="cfg-swatch"><input type="radio" name="cfg-hilo" value="Rojo"><span><i style="background:#c0272d"></i>Rojo</span></label><label class="cfg-swatch"><input type="radio" name="cfg-hilo" value="Blanco"><span><i style="background:#f5f2ea"></i>Blanco</span></label><label class="cfg-swatch"><input type="radio" name="cfg-hilo" value="Negro"><span><i style="background:#151515"></i>Negro</span></label><label class="cfg-swatch"><input type="radio" name="cfg-hilo" value="Azul"><span><i style="background:#2b5ea7"></i>Azul</span></label></div></fieldset>
+            <fieldset><legend>Extras</legend><div class="cfg-extras">
+              <label class="cfg-extra"><input type="checkbox" name="cfg-extra" value="Bordado con nombre/logo en reposacabezas">Bordado con nombre/logo en reposacabezas</label>
+              <label class="cfg-extra"><input type="checkbox" name="cfg-extra" value="Volante a juego">Volante a juego</label>
+              <label class="cfg-extra"><input type="checkbox" name="cfg-extra" value="Paneles de puerta a juego">Paneles de puerta a juego</label>
+            </div></fieldset>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <!-- CÓMO -->
     <section>
       <div class="section-head"><div><h2>Así de simple</h2>
@@ -444,5 +607,64 @@
   <a class="btn btn-light" href="https://wa.me/34658445225" target="_blank" rel="noopener" style="border-color:rgba(20,17,12,.25)">WhatsApp</a>
 </div>
 
+<script>
+(function(){
+  var COLORES={"Negro":"#1b1b1e","Gris antracita":"#3c4046","Beige":"#d8c3a0","Marrón coñac":"#8a4b21","Rojo burdeos":"#6e1423","Azul marino":"#1d2f52","Blanco roto":"#efe9dc","Verde botella":"#17452f"};
+  var HILOS={"Dorado":"#d4a92c","Rojo":"#c0272d","Blanco":"#f5f2ea","Negro":"#151515","Azul":"#2b5ea7"};
+  var PATRONES={"Liso":"none","Rombos":"url(#cfg-pat-rombos)","Líneas verticales":"url(#cfg-pat-lineas)","Panal":"url(#cfg-pat-panal)"};
+  function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:"";}
+  function txt(id){var el=document.getElementById(id);return el?el.value.trim():"";}
+  function all(sel){return Array.prototype.slice.call(document.querySelectorAll(sel));}
+  function actualizar(){
+    var marca=txt("cfg-marca"),modelo=txt("cfg-modelo"),anio=txt("cfg-anio");
+    var parte=val("cfg-parte"),material=val("cfg-material");
+    var c1=val("cfg-color1"),c2=val("cfg-color2");
+    var patron=val("cfg-patron"),hilo=val("cfg-hilo");
+    var extras=all('input[name="cfg-extra"]:checked').map(function(e){return e.value;});
+    var hex1=COLORES[c1]||"#1b1b1e",hex2=COLORES[c2]||"#8a4b21",hexHilo=HILOS[hilo]||"#d4a92c";
+    all(".pv-main").forEach(function(e){e.setAttribute("fill",hex1);});
+    all(".pv-center").forEach(function(e){e.setAttribute("fill",hex2);});
+    var techo=document.getElementById("pv-techo"); if(techo) techo.setAttribute("fill",hex1);
+    var aro=document.querySelector(".pv-volante-aro"); if(aro) aro.setAttribute("stroke",hex1);
+    all(".pv-patron").forEach(function(e){e.setAttribute("fill",PATRONES[patron]||"none");});
+    all(".cfg-pat-linea").forEach(function(e){e.setAttribute("stroke",hexHilo);});
+    all(".pv-costura").forEach(function(e){e.setAttribute("stroke",hexHilo);});
+    var textura="none";
+    if(material==="Cuero perforado") textura="url(#cfg-tex-puntos)";
+    else if(material==="Tela") textura="url(#cfg-tex-tela)";
+    all(".pv-textura").forEach(function(e){e.setAttribute("fill",textura);});
+    var mate=(material==="Alcántara / microfibra"||material==="Tela");
+    all(".pv-brillo").forEach(function(e){e.style.opacity=mate?"0.25":"1";});
+    var esMoto=(parte==="Asiento de moto");
+    document.getElementById("pv-coche").style.display=esMoto?"none":"";
+    document.getElementById("pv-moto").style.display=esMoto?"":"none";
+    var bordado=extras.indexOf("Bordado con nombre/logo en reposacabezas")>=0;
+    all(".pv-bordado").forEach(function(e){
+      e.textContent=(marca||modelo)?(marca+" "+modelo).trim():"Tu nombre";
+      e.setAttribute("fill",hexHilo);
+      e.style.display=bordado?"":"none";
+    });
+    var vehiculo=((marca+" "+modelo).trim()||(esMoto?"Tu moto":"Tu coche"))+(anio?" · "+anio:"");
+    document.getElementById("pv-placa").textContent=vehiculo;
+    var resumen="<strong>"+vehiculo+"</strong> — "+parte.toLowerCase()+" en "+material.toLowerCase()+", "+c1.toLowerCase()+" con centro "+c2.toLowerCase()+", patrón "+patron.toLowerCase()+" e hilo "+hilo.toLowerCase()+".";
+    if(extras.length) resumen+=" Extras: "+extras.join(", ").toLowerCase()+".";
+    document.getElementById("cfg-resumen").innerHTML=resumen;
+    var lineas=["Hola Manuel, he diseñado mi tapizado en la web de Schön Autos y quiero presupuesto sin compromiso.",
+      "Vehículo: "+((marca+" "+modelo).trim()||"sin indicar")+(anio?" ("+anio+")":""),
+      "Qué tapizar: "+parte,
+      "Material: "+material,
+      "Color principal: "+c1,
+      "Color del centro/contraste: "+c2,
+      "Patrón de costura: "+patron,
+      "Color de hilo: "+hilo,
+      "Extras: "+(extras.length?extras.join(", "):"ninguno"),
+      "¿Me puedes dar precio y plazo? Gracias."];
+    document.getElementById("cfg-wa").href="https://wa.me/34658445225?text="+encodeURIComponent(lineas.join("\n"));
+  }
+  var form=document.getElementById("cfg-form");
+  if(form){form.addEventListener("input",actualizar);form.addEventListener("change",actualizar);form.addEventListener("submit",function(e){e.preventDefault();});}
+  actualizar();
+})();
+</script>
 </body>
 </html>
