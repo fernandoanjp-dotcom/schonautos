@@ -272,6 +272,63 @@
     .cfg-summary{font-size:13.5px}
   }
   @media (max-width:560px){.cfg-row{grid-template-columns:1fr 1fr}.cfg-row .cfg-field:last-child{grid-column:span 2}}
+
+  /* ---------- Configurador avanzado ---------- */
+  .cfg-field select,.cfg-field textarea{width:100%;min-height:48px;padding:11px 13px;border-radius:12px;border:1px solid rgba(245,239,224,.3);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-weight:600}
+  .cfg-field select option{color:#14110c;background:#fff}
+  .cfg-field select:focus,.cfg-field textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .cfg-busca{margin-bottom:8px}
+  .cfg [hidden]{display:none!important}
+  .cfg-assistant{margin-top:18px;background:rgba(255,255,255,.06);border:1px solid rgba(212,175,55,.45);border-radius:18px;padding:16px}
+  .cfg-assistant h3{color:#fff;font-size:19px;font-weight:900}
+  .cfg-assistant p{color:var(--on-dark-muted);font-size:14.5px;font-weight:600;margin-top:5px;line-height:1.5}
+  .cfg-chat{display:grid;gap:8px;margin-top:12px;max-height:240px;overflow:auto}
+  .cfg-msg{padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.5;font-weight:600;max-width:92%}
+  .cfg-msg-cliente{justify-self:end;background:var(--gold);color:#14110c;border-bottom-right-radius:4px}
+  .cfg-msg-asistente{justify-self:start;background:rgba(0,0,0,.38);color:var(--on-dark);border:1px solid rgba(245,239,224,.2);border-bottom-left-radius:4px}
+  .cfg-examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .cfg-example{min-height:44px;padding:9px 13px;border-radius:999px;border:1px solid rgba(245,239,224,.35);background:rgba(255,255,255,.05);color:var(--on-dark);font:inherit;font-weight:700;font-size:13.5px;cursor:pointer;text-align:left}
+  .cfg-example:active{transform:scale(.98)}
+  .cfg-assistant-row{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:12px;align-items:stretch}
+  .cfg-assistant textarea{width:100%;min-height:56px;resize:vertical;padding:12px 13px;border-radius:12px;border:1px solid rgba(245,239,224,.3);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-weight:600}
+  .cfg-assistant textarea::placeholder{color:rgba(245,239,224,.45)}
+  .cfg-apply{min-height:56px;padding:12px 18px;border:0;border-radius:12px;background:var(--gold);color:#14110c;font:inherit;font-weight:900;cursor:pointer}
+  .cfg-stage{position:relative;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+  .cfg-stage:active{cursor:grabbing}
+  .cfg-angle-badge{position:absolute;top:10px;right:10px;z-index:2;background:rgba(0,0,0,.68);color:#f5efe0;border:1px solid rgba(212,175,55,.6);border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:800;pointer-events:none}
+  .cfg-giro{margin-top:10px;display:grid;gap:6px}
+  .cfg-giro label{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--gold)}
+  .cfg-giro input[type=range]{width:100%;min-height:36px;accent-color:var(--gold)}
+  .cfg-giro-vista{font-size:13.5px;color:var(--on-dark-muted);font-weight:700}
+  .cfg-photo{margin-top:16px;border-top:1px solid rgba(245,239,224,.18);padding-top:14px}
+  .cfg-photo-btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:11px 14px;border-radius:12px;border:1px dashed rgba(212,175,55,.7);color:var(--on-dark);font-weight:800;cursor:pointer;text-align:center;background:rgba(255,255,255,.04)}
+  .cfg-photo-view{margin-top:10px;height:250px;overflow:hidden;border-radius:14px;background:#000;position:relative;cursor:grab;touch-action:none}
+  .cfg-photo-view img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;transform-origin:center}
+  .cfg-photo-tools{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin-top:8px}
+  .cfg-photo-tools input[type=range]{width:100%;min-height:36px;accent-color:var(--gold)}
+  .cfg-photo-remove{min-height:44px;padding:9px 13px;border-radius:999px;border:1px solid rgba(245,239,224,.35);background:transparent;color:var(--on-dark);font:inherit;font-weight:800;cursor:pointer}
+  @media (max-width:640px){.cfg-assistant-row{grid-template-columns:1fr}.cfg-apply{width:100%}.cfg-msg{max-width:100%}}
+
+
+  /* ---------- Verlo en tu coche ---------- */
+  .cfg-ia{margin-top:14px;background:rgba(255,255,255,.05);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:15px}
+  .cfg-ia h3{color:#fff;font-size:18px;font-weight:900}
+  .cfg-ia p{color:var(--on-dark-muted);font-size:14px;font-weight:600;line-height:1.55;margin-top:6px}
+  .cfg-privacidad{display:flex;gap:11px;align-items:flex-start;margin-top:12px;padding:12px;border:1px solid rgba(245,239,224,.25);border-radius:12px;font-size:13.5px;font-weight:700;line-height:1.5;cursor:pointer}
+  .cfg-privacidad input{width:22px;height:22px;flex:0 0 22px;accent-color:var(--gold);margin-top:1px}
+  .cfg-generar{display:flex;width:100%;align-items:center;justify-content:center;min-height:54px;margin-top:12px;border:0;border-radius:12px;background:var(--gold);color:#14110c;font:inherit;font-weight:900;cursor:pointer;padding:12px 16px}
+  .cfg-generar:disabled{opacity:.55;cursor:wait}
+  .cfg-intentos{font-size:13px!important}
+  .cfg-ia-estado{margin-top:10px;padding:11px 13px;border-radius:12px;background:rgba(0,0,0,.38);border:1px solid rgba(245,239,224,.2);color:var(--on-dark)!important}
+  .cfg-compare{position:relative;margin-top:12px;height:280px;overflow:hidden;border-radius:14px;background:#000}
+  .cfg-compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .cfg-compare .cfg-despues{clip-path:inset(0 0 0 50%)}
+  .cfg-compare span{position:absolute;top:10px;z-index:2;background:rgba(0,0,0,.68);color:#fff;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:800}
+  .cfg-compare .cfg-antes-tag{left:10px}.cfg-compare .cfg-despues-tag{right:10px}
+  .cfg-compare-linea{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gold);z-index:2;transform:translateX(-50%)}
+  .cfg-compare-range{width:100%;min-height:40px;accent-color:var(--gold);margin-top:6px}
+  .cfg-descargar{display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:8px;border-radius:12px;border:1px solid rgba(212,175,55,.7);color:var(--on-dark);font-weight:900;text-decoration:none;padding:11px 14px}
+
 </style>
 </head>
 <body>
@@ -436,10 +493,27 @@
     <section id="configurador">
       <div class="cfg">
         <h2>Diseña tu tapizado</h2>
-        <p class="cfg-intro">Pon tu marca y modelo, elige material, colores y costura, y mira al instante cómo quedaría. Cuando te guste, envíanos tu diseño por WhatsApp y te damos presupuesto sin compromiso.</p>
+        <p class="cfg-intro">Elige tu marca y modelo de la lista, cuéntale tu idea al asistente o ajusta material, colores y costura, y gira la vista para ver cómo quedaría. Cuando te guste, envíanos tu diseño por WhatsApp y te damos presupuesto sin compromiso.</p>
+        
+        <div class="cfg-assistant">
+          <h3>Asistente de diseño</h3>
+          <p>Cuéntanos con tus palabras cómo lo quieres y lo aplicamos al instante a la vista previa. Después puedes ajustar cualquier detalle con los controles de abajo.</p>
+          <div class="cfg-chat" id="cfg-chat" aria-live="polite">
+            <div class="cfg-msg cfg-msg-asistente">Hola. Por ejemplo, dime tu coche y tu idea: «Quiero mi Seat León con asientos de cuero burdeos, rombos e hilo dorado».</div>
+          </div>
+          <div class="cfg-examples">
+            <button type="button" class="cfg-example">Asientos de cuero rojo burdeos con rombos e hilo dorado</button>
+            <button type="button" class="cfg-example">Interior negro en alcántara con costura roja</button>
+            <button type="button" class="cfg-example">Volante y puertas en cuero coñac</button>
+          </div>
+          <div class="cfg-assistant-row">
+            <label class="cfg-field" style="margin:0"><span style="display:none">Escribe tu idea</span><textarea id="cfg-idea" rows="2" placeholder="Ej. Quiero mi Volkswagen Golf con asientos de cuero negro, centro beige, panal e hilo blanco y bordado en los reposacabezas"></textarea></label>
+            <button type="button" class="cfg-apply" id="cfg-aplicar">Aplicar mi idea</button>
+          </div>
+        </div>
         <div class="cfg-grid">
           <div class="cfg-preview">
-            <svg id="cfg-svg" viewBox="0 0 560 360" role="img" aria-label="Vista previa orientativa del tapizado elegido">
+            <div class="cfg-stage" id="cfg-stage" aria-label="Vista previa orientativa. Arrastra para girarla 360 grados"><span class="cfg-angle-badge" id="cfg-angle-badge">0° · Frontal</span><svg id="cfg-svg" viewBox="0 0 560 360" role="img" aria-label="Vista previa orientativa del tapizado elegido">
               <defs>
                 <linearGradient id="cfg-fondo" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0" stop-color="#2a251c"/><stop offset="1" stop-color="#100e0a"/>
@@ -519,18 +593,65 @@
                 <path d="M120 292 L170 330 M430 282 L392 330" stroke="#14110c" stroke-width="12" stroke-linecap="round"/>
                 <text class="pv-bordado" x="285" y="196" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#d4a92c" style="display:none"></text>
               </g>
+              
+              <g id="pv-detalle" opacity="0" pointer-events="none">
+                <rect x="92" y="58" width="376" height="238" rx="26" class="pv-center" fill="#8a4b21"/>
+                <rect x="92" y="58" width="376" height="238" rx="26" class="pv-patron" fill="url(#cfg-pat-rombos)"/>
+                <rect x="92" y="58" width="376" height="238" rx="26" class="pv-textura" fill="none"/>
+                <rect x="112" y="78" width="336" height="198" rx="20" fill="none" class="pv-costura" stroke="#d4a92c" stroke-width="3" stroke-dasharray="7 5"/>
+                <rect x="92" y="58" width="376" height="238" rx="26" fill="url(#cfg-brillo)"/>
+                <rect x="178" y="252" width="204" height="30" rx="15" fill="#000" opacity=".72"/>
+                <text x="280" y="272" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="14" fill="#f5efe0">Detalle de costura y material</text>
+              </g>
               <rect x="130" y="322" width="300" height="30" rx="15" fill="#000" stroke="#d4a92c"/>
               <text id="pv-placa" x="280" y="342" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#f5efe0">Tu coche</text>
-            </svg>
+            </svg></div>
+            <div class="cfg-giro">
+              <label for="cfg-giro">Arrastra para girar la vista · 360°</label>
+              <input type="range" id="cfg-giro" min="0" max="360" step="1" value="0" aria-label="Girar la vista 360 grados">
+              <span class="cfg-giro-vista" id="cfg-giro-vista">Vista frontal: asientos y volante</span>
+            </div>
             <p class="cfg-summary" id="cfg-resumen" aria-live="polite"></p>
             <a class="btn cfg-wa" id="cfg-wa" href="https://wa.me/34658445225" target="_blank" rel="noopener">Enviar mi diseño por WhatsApp</a>
-            <p class="cfg-note">Vista orientativa para hacerte una idea del resultado. El acabado final se confirma en el taller según tu coche y el material elegido.</p>
+            <p class="cfg-note">Vista orientativa en 360° para hacerte una idea del resultado: no es tu coche exacto. El acabado final se confirma en el taller según tu coche y el material elegido.</p>
+            <div class="cfg-photo">
+              <label class="cfg-photo-btn" for="cfg-foto">Sube una foto de tu interior para compararla</label>
+              <input type="file" id="cfg-foto" accept="image/*" hidden>
+              <div class="cfg-photo-view" id="cfg-foto-vista" hidden><img id="cfg-foto-img" alt="Foto de tu interior subida por ti"></div>
+              <div class="cfg-photo-tools" id="cfg-foto-tools" hidden>
+                <input type="range" id="cfg-foto-zoom" min="1" max="3" step="0.05" value="1" aria-label="Zoom de tu foto">
+                <button type="button" class="cfg-photo-remove" id="cfg-foto-quitar">Quitar foto</button>
+              </div>
+              <p class="cfg-note">Tu foto solo se muestra en tu navegador para que la compares y la muevas con el dedo; no se sube a ningún servidor. En esta versión no se retapiza automáticamente: el diseño de arriba es la vista orientativa y en el taller confirmamos el acabado sobre tu coche real.</p>
+              <div class="cfg-ia" id="cfg-ia">
+                <h3>Verlo en tu coche</h3>
+                <p>Sube una foto de tu interior, deja tu diseño elegido arriba y genera una vista previa sobre tu propio coche. Podrás comparar el antes y el después con un deslizador, descargar la imagen y enviarnos el diseño por WhatsApp.</p>
+                <label class="cfg-privacidad"><input type="checkbox" id="cfg-ia-privacidad"><span>Acepto que mi foto se envíe a un servicio de edición de imágenes solo para generar esta vista previa. No se guardará en la web.</span></label>
+                <button type="button" class="cfg-generar" id="cfg-ia-generar">Generar vista en mi coche</button>
+                <p class="cfg-intentos" id="cfg-ia-intentos"></p>
+                <p class="cfg-ia-estado" id="cfg-ia-estado" aria-live="polite">Esperando tu foto y tu diseño.</p>
+                <div class="cfg-compare" id="cfg-compare" hidden>
+                  <img id="cfg-antes" alt="Tu interior antes del diseño">
+                  <img id="cfg-despues" class="cfg-despues" alt="Vista previa de tu interior con el tapizado elegido">
+                  <span class="cfg-antes-tag">Antes</span><span class="cfg-despues-tag">Después</span>
+                  <div class="cfg-compare-linea" id="cfg-compare-linea"></div>
+                </div>
+                <input type="range" class="cfg-compare-range" id="cfg-compare-range" min="0" max="100" value="50" aria-label="Comparar antes y después" hidden>
+                <a class="cfg-descargar" id="cfg-ia-descargar" href="#" download="mi-tapizado-schon-autos.png" hidden>Descargar la imagen generada</a>
+              </div>
+
+            </div>
+
           </div>
           <form class="cfg-form" id="cfg-form">
             <div class="cfg-row">
-              <div class="cfg-field"><label for="cfg-marca">Marca</label><input id="cfg-marca" list="cfg-marcas" placeholder="Ej. Seat" autocomplete="off"><datalist id="cfg-marcas"><option value="Seat"></option><option value="Volkswagen"></option><option value="Renault"></option><option value="Peugeot"></option><option value="Citroën"></option><option value="Dacia"></option><option value="Ford"></option><option value="Opel"></option><option value="Toyota"></option><option value="Hyundai"></option><option value="Kia"></option><option value="Nissan"></option><option value="Fiat"></option><option value="BMW"></option><option value="Mercedes-Benz"></option><option value="Audi"></option><option value="Mini"></option><option value="Alfa Romeo"></option><option value="Land Rover"></option><option value="Porsche"></option><option value="Skoda"></option><option value="Honda"></option><option value="Mazda"></option><option value="Volvo"></option><option value="Jeep"></option><option value="Suzuki"></option><option value="Mitsubishi"></option><option value="Cupra"></option><option value="Tesla"></option></datalist></div>
-              <div class="cfg-field"><label for="cfg-modelo">Modelo</label><input id="cfg-modelo" placeholder="Ej. León" autocomplete="off"></div>
-              <div class="cfg-field"><label for="cfg-anio">Año (opcional)</label><input id="cfg-anio" type="number" min="1950" max="2035" inputmode="numeric" placeholder="Ej. 2019"></div>
+              <div class="cfg-field"><label for="cfg-marca">Marca</label><input class="cfg-busca" id="cfg-busca-marca" type="search" placeholder="Buscar marca (opcional)" autocomplete="off" aria-label="Buscar marca"><select id="cfg-marca" aria-label="Marca del coche"></select></div>
+              <div class="cfg-field"><label for="cfg-modelo">Modelo</label><select id="cfg-modelo" aria-label="Modelo del coche" disabled><option value="">Primero elige la marca</option></select></div>
+              <div class="cfg-field"><label for="cfg-anio">Año</label><select id="cfg-anio" aria-label="Año del coche"></select></div>
+            </div>
+            <div class="cfg-row" id="cfg-otros" hidden>
+              <div class="cfg-field" id="cfg-otra-marca-wrap" hidden><label for="cfg-otra-marca">Tu marca</label><input id="cfg-otra-marca" placeholder="Escribe tu marca" autocomplete="off"></div>
+              <div class="cfg-field" id="cfg-otro-modelo-wrap" hidden><label for="cfg-otro-modelo">Tu modelo</label><input id="cfg-otro-modelo" placeholder="Escribe tu modelo" autocomplete="off"></div>
             </div>
             <fieldset><legend>Qué quieres tapizar</legend><div class="cfg-pills"><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Asientos completos" checked><span>Asientos completos</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Asientos delanteros"><span>Asientos delanteros</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Volante"><span>Volante</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Paneles de puerta"><span>Paneles de puerta</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Techo"><span>Techo</span></label><label class="cfg-pill"><input type="radio" name="cfg-parte" value="Asiento de moto"><span>Asiento de moto</span></label></div></fieldset>
             <fieldset><legend>Material</legend><div class="cfg-pills"><label class="cfg-pill"><input type="radio" name="cfg-material" value="Cuero natural" checked><span>Cuero natural</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Polipiel"><span>Polipiel</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Alcántara / microfibra"><span>Alcántara / microfibra</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Tela"><span>Tela</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Cuero perforado"><span>Cuero perforado</span></label><label class="cfg-pill"><input type="radio" name="cfg-material" value="Combinado cuero + alcántara"><span>Combinado cuero + alcántara</span></label></div></fieldset>
@@ -609,14 +730,290 @@
 
 <script>
 (function(){
+  "use strict";
+  // Endpoint del servidor de edición de imágenes. Vacío = función aún no activada.
+  // Cuando el taller despliegue el servidor, pegar aquí su URL (ver servidor-ia/README.md).
+  const IA_ENDPOINT = "";
+  const IA_INTENTOS_DIA = 3;
+  var DATOS = {"Abarth":["500","595","695","124 Spider","600e"],"Aiways":["U5","U6"],"Alfa Romeo":["Giulia","Stelvio","Giulietta","Mito","Tonale","Junior","159","147","156","GT","Brera","Spider","4C"],"Alpine":["A110","A290"],"Aston Martin":["DB11","DB12","DBX","Vantage","Vanquish","DBS","Rapide"],"Audi":["A1","A3","A4","A5","A6","A7","A8","Q2","Q3","Q4 e-tron","Q5","Q6 e-tron","Q7","Q8","TT","R8","e-tron GT","S3","S4","S5","S6","S7","S8","RS3","RS4","RS5","RS6","RS7"],"Bentley":["Bentayga","Continental GT","Flying Spur","Mulsanne"],"BMW":["Serie 1","Serie 2","Serie 3","Serie 4","Serie 5","Serie 6","Serie 7","Serie 8","X1","X2","X3","X4","X5","X6","X7","XM","Z4","i3","i4","i5","i7","iX","iX1","iX2","M2","M3","M4","M5","M8"],"BYD":["Atto 3","Dolphin","Dolphin Surf","Seal","Seal U","Sealion 7","Han","Tang"],"Cadillac":["Escalade","CT4","CT5","XT4","XT5","XT6","Lyriq"],"Chevrolet":["Aveo","Cruze","Camaro","Corvette","Trax","Equinox","Blazer","Tahoe","Spark","Malibu","Orlando","Captiva"],"Chrysler":["300C","Grand Voyager","PT Cruiser","Neon","Crossfire"],"Citroën":["C1","C2","C3","C4","C5","C6","C8","C3 Aircross","C5 Aircross","C4 Picasso","Grand C4 Picasso","Berlingo","SpaceTourer","Jumpy","Jumper","Xsara","Xantia","Saxo","ë-C3","ë-C4"],"Cupra":["León","Formentor","Ateca","Born","Tavascan","Terramar"],"Dacia":["Sandero","Logan","Duster","Jogger","Spring","Bigster","Lodgy","Dokker"],"Dodge":["Charger","Challenger","Durango","Journey","Caliber","Nitro"],"DS":["DS 3","DS 4","DS 7","DS 9"],"Ebro":["S700","S800"],"Ferrari":["Roma","Portofino","296 GTB","296 GTS","SF90 Stradale","812 Superfast","Purosangue","F8 Tributo","488 GTB","458 Italia","California"],"Fiat":["500","500X","500L","600","Panda","Grande Panda","Tipo","124 Spider","Doblò","Scudo","Ducato","Punto","Bravo","Stilo","Multipla","Uno","Croma","Fiorino","Qubo"],"Ford":["Fiesta","Focus","Mondeo","Kuga","Puma","Mustang","Mustang Mach-E","Explorer","Edge","EcoSport","Galaxy","S-Max","C-Max","B-Max","Ka","Ka+","Tourneo Connect","Transit Connect","Transit Custom","Ranger","Bronco","Capri","Escort","Sierra"],"Genesis":["G70","G80","GV60","GV70","GV80"],"Honda":["Civic","Jazz","CR-V","HR-V","ZR-V","Honda e","e:Ny1","Accord","CR-Z","Insight","Legend","Integra","S2000","NSX","Prelude"],"Hyundai":["i10","i20","i30","i40","Elantra","Sonata","Tucson","Santa Fe","Kona","Bayon","IONIQ","IONIQ 5","IONIQ 6","IONIQ 9","Inster","Veloster","ix20","ix35","Getz","Accent","Coupé","Terracan","Staria"],"Infiniti":["Q30","Q50","Q60","Q70","QX30","QX50","QX60","QX70","QX80"],"Isuzu":["D-Max","Trooper","Rodeo"],"Jaecoo":["Jaecoo 7"],"Jaguar":["XE","XF","XJ","E-Pace","F-Pace","I-Pace","F-Type","XK","X-Type","S-Type"],"Jeep":["Renegade","Compass","Cherokee","Grand Cherokee","Wrangler","Gladiator","Avenger","Wagoneer","Commander","Patriot"],"KGM":["Tivoli","Korando","Torres","Rexton","Musso","Actyon"],"Kia":["Picanto","Rio","Ceed","Proceed","XCeed","Stonic","Niro","Sportage","Sorento","EV3","EV4","EV6","EV9","Stinger","Optima","Cerato","Carens","Carnival","Soul","Venga","PV5"],"Lamborghini":["Huracán","Revuelto","Urus","Temerario","Aventador","Gallardo","Murciélago"],"Lancia":["Ypsilon","Delta","Musa","Thema","Voyager","Phedra","Kappa","Lybra"],"Land Rover":["Defender","Discovery","Discovery Sport","Range Rover","Range Rover Sport","Range Rover Evoque","Range Rover Velar","Freelander"],"Leapmotor":["T03","C10","B10"],"Lexus":["CT","IS","ES","GS","LS","UX","NX","RX","RZ","LBX","LC","RC","SC"],"Lotus":["Emira","Eletre","Emeya","Evija","Elise","Exige","Evora"],"Lynk & Co":["01","02"],"Maserati":["Ghibli","Quattroporte","Levante","Grecale","GranTurismo","GranCabrio","MC20"],"Mazda":["Mazda2","Mazda3","Mazda6","MX-5","MX-30","CX-3","CX-30","CX-5","CX-60","CX-80","RX-8","626","323","Premacy","MPV","BT-50"],"McLaren":["570S","720S","750S","Artura","GT","765LT","P1"],"Mercedes-Benz":["Clase A","Clase B","Clase C","Clase E","Clase S","CLA","CLS","GLA","GLB","GLC","GLE","GLS","Clase G","SL","SLC","AMG GT","Clase V","Vito","Viano","EQA","EQB","EQE","EQS","Sprinter","CLK","SLK","ML","GL","GLK"],"MG":["MG3","MG4","MG5","ZS","HS","Marvel R","Cyberster"],"Mini":["Cooper","Clubman","Countryman","Aceman","Cabrio","Paceman","Coupé","Roadster","One"],"Mitsubishi":["ASX","Outlander","Eclipse Cross","Colt","Space Star","Montero","Montero Sport","L200","Lancer","Galant","Carisma","Eclipse","3000GT","Grandis"],"NIO":["ET5","ET7","EL6","EL8"],"Nissan":["Micra","Note","Juke","Qashqai","X-Trail","Ariya","Leaf","370Z","350Z","GT-R","Primera","Almera","Tiida","Pulsar","Pathfinder","Navara","Terrano","Patrol","Murano","Cube","Pixo","NV200","Townstar","Interstar","Primastar"],"Omoda":["Omoda 5"],"Opel":["Corsa","Astra","Insignia","Mokka","Crossland","Grandland","Zafira","Meriva","Adam","Agila","Antara","Combo","Vivaro","Movano","Frontera","Omega","Vectra","Tigra","Calibra","GT","Ampera","Signum"],"Peugeot":["106","107","108","205","206","207","208","306","307","308","406","407","408","508","607","2008","3008","5008","Partner","Rifter","Traveller","Expert","Boxer","RCZ","1007","4007","4008","Bipper"],"Polestar":["Polestar 2","Polestar 3","Polestar 4"],"Porsche":["911","718 Boxster","718 Cayman","Panamera","Macan","Cayenne","Taycan","918 Spyder","Carrera GT","944","928","968"],"Renault":["Clio","Mégane","Scénic","Grand Scénic","Captur","Kadjar","Koleos","Austral","Rafale","Arkana","Twingo","Zoe","Megane E-Tech","Scenic E-Tech","R5 E-Tech","R4 E-Tech","Kangoo","Trafic","Master","Express","Talisman","Latitude","Laguna","Fluence","Modus","Wind","Espace","Vel Satis","Avantime","Alaskan"],"Rolls-Royce":["Ghost","Phantom","Cullinan","Wraith","Dawn","Spectre"],"Saab":["9-3","9-5","900","9000","9-3X"],"Seat":["Ibiza","León","Arona","Ateca","Tarraco","Toledo","Altea","Alhambra","Mii","Exeo","Córdoba","Arosa","600","127","124","Ronda","Málaga","Marbella","Terra","Inca"],"Skoda":["Fabia","Octavia","Superb","Kamiq","Karoq","Kodiaq","Elroq","Enyaq","Scala","Rapid","Roomster","Yeti","Citigo","Felicia","Favorit"],"Smart":["Fortwo","Forfour","#1","#3","#5","Roadster"],"SsangYong":["Tivoli","Korando","Rexton","Musso","Rodius","Actyon","Kyron","Chairman"],"Subaru":["Impreza","Legacy","Outback","Forester","XV","Crosstrek","BRZ","WRX","Levorg","Solterra","Tribeca","Justy"],"Suzuki":["Swift","Vitara","S-Cross","Ignis","Jimny","Baleno","Across","Swace","Alto","Splash","SX4","Grand Vitara","Kizashi","Liana","Wagon R","Samurai","e Vitara"],"Tesla":["Model 3","Model Y","Model S","Model X","Cybertruck","Roadster"],"Toyota":["Aygo","Aygo X","Yaris","Yaris Cross","Corolla","Corolla Cross","C-HR","RAV4","Highlander","Land Cruiser","Land Cruiser Prado","Hilux","Camry","Prius","Mirai","GR86","GR Supra","GR Yaris","bZ4X","Proace","Proace City","Avensis","Auris","Verso","Urban Cruiser","iQ","MR2","Celica","Supra"],"Volkswagen":["Polo","Golf","Golf Plus","Golf Sportsvan","Passat","Arteon","T-Roc","T-Cross","Taigo","Tiguan","Touareg","Touran","Sharan","Up!","ID.3","ID.4","ID.5","ID.7","ID. Buzz","Caddy","Transporter","Multivan","California","Amarok","Beetle","Scirocco","Eos","Jetta","Bora","Vento","Corrado","CC","Phaeton"],"Volvo":["XC40","XC60","XC90","C40","EC40","EX30","EX40","EX90","S60","S90","V40","V60","V90","C30","C70","S40","S80","V50","V70","XC70","850","940","240","PV544"],"XPeng":["G6","G9","P7"],"Zeekr":["001","X","7X"]};
   var COLORES={"Negro":"#1b1b1e","Gris antracita":"#3c4046","Beige":"#d8c3a0","Marrón coñac":"#8a4b21","Rojo burdeos":"#6e1423","Azul marino":"#1d2f52","Blanco roto":"#efe9dc","Verde botella":"#17452f"};
   var HILOS={"Dorado":"#d4a92c","Rojo":"#c0272d","Blanco":"#f5f2ea","Negro":"#151515","Azul":"#2b5ea7"};
   var PATRONES={"Liso":"none","Rombos":"url(#cfg-pat-rombos)","Líneas verticales":"url(#cfg-pat-lineas)","Panal":"url(#cfg-pat-panal)"};
+
+  function normalizar(t){
+    return String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9#.+ ]+/g," ").replace(/\s+/g," ").trim();
+  }
+  function contiene(texto,frase){
+    return (" "+texto+" ").indexOf(" "+frase+" ")>=0;
+  }
+  var ALIAS_MARCA={"vw":"Volkswagen","mercedes":"Mercedes-Benz","mercedes benz":"Mercedes-Benz","landrover":"Land Rover","alfa":"Alfa Romeo","ssangyong":"SsangYong","kgm":"KGM","xpeng":"XPeng","byd":"BYD","mg":"MG","ds":"DS","bmw":"BMW","mini":"Mini"};
+  var SINONIMOS_COLOR=[
+    ["Rojo burdeos",/(rojo burdeos|burdeos|granate)/g],
+    ["Marrón coñac",/(marron conac|conac|marron|camel|cuero natural marron)/g],
+    ["Gris antracita",/(gris antracita|antracita|gris)/g],
+    ["Azul marino",/(azul marino|azul)/g],
+    ["Blanco roto",/(blanco roto|blanco|crema|marfil)/g],
+    ["Verde botella",/(verde botella|verde)/g],
+    ["Beige",/(beige|arena)/g],
+    ["Negro",/(negro|negra)/g],
+    ["Rojo burdeos",/(rojo|roja)/g]
+  ];
+
+  function parsearIdea(textoOriginal){
+    var texto=normalizar(textoOriginal);
+    var r={extras:[],entendido:[]};
+    if(!texto) return r;
+    // Año
+    var mAnio=texto.match(/\b(19[5-9][0-9]|20[0-2][0-9])\b/);
+    if(mAnio){r.anio=mAnio[1];r.entendido.push("año "+r.anio);}
+    else if(/clasico|antiguo/.test(texto)){r.anio="Clásico / anterior a 1990";r.entendido.push("clásico");}
+    // Marca: alias y nombres, los más largos primero
+    var marcas=Object.keys(DATOS).sort(function(a,b){return normalizar(b).length-normalizar(a).length;});
+    for(var i=0;i<marcas.length;i++){
+      if(contiene(texto,normalizar(marcas[i]))){r.marca=marcas[i];break;}
+    }
+    if(!r.marca){
+      var alias=Object.keys(ALIAS_MARCA).sort(function(a,b){return b.length-a.length;});
+      for(var j=0;j<alias.length;j++){
+        if(contiene(texto,alias[j])){r.marca=ALIAS_MARCA[alias[j]];break;}
+      }
+    }
+    // Modelo dentro de la marca, o modelo inconfundible de una sola marca
+    function buscarModelo(marca){
+      var modelos=(DATOS[marca]||[]).slice().sort(function(a,b){return normalizar(b).length-normalizar(a).length;});
+      for(var k=0;k<modelos.length;k++){
+        var nm=normalizar(modelos[k]);
+        if(nm.length>=2 && contiene(texto,nm)) return modelos[k];
+      }
+      return null;
+    }
+    if(r.marca){
+      r.modelo=buscarModelo(r.marca);
+    }else{
+      var candidatos=[];
+      marcas.forEach(function(marca){
+        (DATOS[marca]||[]).forEach(function(modelo){
+          var nm=normalizar(modelo);
+          if(nm.length>=4 && contiene(texto,nm)) candidatos.push({marca:marca,modelo:modelo,largo:nm.length});
+        });
+      });
+      var marcasCandidatas={};
+      candidatos.forEach(function(c){marcasCandidatas[c.marca]=true;});
+      if(candidatos.length && Object.keys(marcasCandidatas).length===1){
+        candidatos.sort(function(a,b){return b.largo-a.largo;});
+        r.marca=candidatos[0].marca;r.modelo=candidatos[0].modelo;
+      }
+    }
+    if(r.marca) r.entendido.push(r.marca+(r.modelo?" "+r.modelo:""));
+    // Extras antes que la parte, para no confundir «volante a juego»
+    var esVolanteAJuego=/volante a juego/.test(texto);
+    var esPanelesAJuego=/(paneles|puertas) a juego/.test(texto);
+    if(/bordado|bordar|nombre en|logo en/.test(texto)){r.extras.push("Bordado con nombre/logo en reposacabezas");r.entendido.push("bordado en reposacabezas");}
+    if(esVolanteAJuego){r.extras.push("Volante a juego");r.entendido.push("volante a juego");}
+    if(esPanelesAJuego){r.extras.push("Paneles de puerta a juego");r.entendido.push("paneles a juego");}
+    // Parte
+    var hablaVolante=contiene(texto,"volante")&&!esVolanteAJuego;
+    var hablaPuertas=/(puertas|paneles)/.test(texto)&&!esPanelesAJuego;
+    if(/\bmoto\b|motocicleta/.test(texto)){r.parte="Asiento de moto";}
+    else if(hablaVolante&&hablaPuertas){r.parte="Paneles de puerta";if(r.extras.indexOf("Volante a juego")<0){r.extras.push("Volante a juego");r.entendido.push("volante a juego");}}
+    else if(hablaPuertas){r.parte="Paneles de puerta";}
+    else if(hablaVolante){r.parte="Volante";}
+    else if(/\btecho\b/.test(texto)){r.parte="Techo";}
+    else if(/asientos delanteros|delanteros/.test(texto)){r.parte="Asientos delanteros";}
+    else if(/asientos|asiento|interior|habitaculo/.test(texto)){r.parte="Asientos completos";}
+    if(r.parte) r.entendido.push(r.parte.toLowerCase());
+    // Material
+    if(/combinado|cuero (y|con) alcantara|alcantara (y|con) cuero/.test(texto)) r.material="Combinado cuero + alcántara";
+    else if(/perforado/.test(texto)) r.material="Cuero perforado";
+    else if(/alcantara|microfibra/.test(texto)) r.material="Alcántara / microfibra";
+    else if(/polipiel|sintetico|vinilo/.test(texto)) r.material="Polipiel";
+    else if(/\btela\b/.test(texto)) r.material="Tela";
+    else if(/\bcuero\b|\bpiel\b/.test(texto)) r.material="Cuero natural";
+    if(r.material) r.entendido.push(r.material.toLowerCase());
+    // Hilo primero, y se retira del texto para no contarlo como color principal
+    var textoColores=texto;
+    var mHilo=texto.match(/(?:hilo|costuras?)\s+(?:de\s+|en\s+)?(dorado|dorada|rojo|roja|blanco|blanca|negro|negra|azul)/);
+    if(mHilo){
+      var mapaHilo={dorado:"Dorado",dorada:"Dorado",rojo:"Rojo",roja:"Rojo",blanco:"Blanco",blanca:"Blanco",negro:"Negro",negra:"Negro",azul:"Azul"};
+      r.hilo=mapaHilo[mHilo[1]];
+      textoColores=texto.replace(mHilo[0]," ");
+      r.entendido.push("hilo "+r.hilo.toLowerCase());
+    }
+    // Colores principal y de centro, en orden de aparición
+    var menciones=[];
+    SINONIMOS_COLOR.forEach(function(par){
+      var re=new RegExp(par[1].source,"g"),m;
+      while((m=re.exec(textoColores))!==null){
+        menciones.push({color:par[0],pos:m.index,fin:m.index+m[0].length});
+      }
+    });
+    menciones.sort(function(a,b){return a.pos-b.pos;});
+    // Quita menciones solapadas (p. ej. «rojo» dentro de «rojo burdeos»)
+    var limpias=[];
+    menciones.forEach(function(m){
+      var solapa=limpias.some(function(x){return m.pos<x.fin && x.pos<m.fin;});
+      if(!solapa) limpias.push(m);
+    });
+    limpias.forEach(function(m){
+      var antes=textoColores.slice(Math.max(0,m.pos-26),m.pos);
+      if(/centro|contraste/.test(antes) && !r.color2){r.color2=m.color;}
+      else if(!r.color1){r.color1=m.color;}
+      else if(!r.color2 && m.color!==r.color1){r.color2=m.color;}
+    });
+    if(r.color1 && !r.color2) r.color2=r.color1;
+    if(r.color1) r.entendido.push("color "+r.color1.toLowerCase()+(r.color2&&r.color2!==r.color1?" con centro "+r.color2.toLowerCase():""));
+    // Patrón
+    if(/rombos/.test(texto)) r.patron="Rombos";
+    else if(/panal|hexagono|hexagonal/.test(texto)) r.patron="Panal";
+    else if(/lineas|vertical/.test(texto)) r.patron="Líneas verticales";
+    else if(/\bliso\b|sin patron/.test(texto)) r.patron="Liso";
+    if(r.patron) r.entendido.push("patrón "+r.patron.toLowerCase());
+    return r;
+  }
+
+  function vistaParaAngulo(grados){
+    var a=((grados%360)+360)%360;
+    var rad=a*Math.PI/180;
+    var cos=Math.cos(rad),sen=Math.sin(rad);
+    var detalle=Math.max(0,1-Math.abs(a-180)/70);
+    detalle=detalle*detalle;
+    var etiqueta,descripcion;
+    if(a<45||a>=315){etiqueta="Frontal";descripcion="Vista frontal: asientos y volante";}
+    else if(a<135){etiqueta="Lateral";descripcion="Vista lateral: panel de puerta y asiento";}
+    else if(a<225){etiqueta="Detalle";descripcion="Detalle de costura y material";}
+    else{etiqueta="Lateral";descripcion="Vista lateral: volante y asiento del conductor";}
+    return {
+      angulo:Math.round(a),etiqueta:etiqueta,descripcion:descripcion,
+      escalaX:0.58+0.42*Math.abs(cos),
+      desplazamientoX:sen*34,
+      inclinacion:sen*7,
+      opacidadDetalle:detalle,
+      opacidadInterior:1-detalle*0.88
+    };
+  }
+
+  function construirPromptIA(c,idea){
+    var vehiculo=((c.marca+" "+c.modelo).trim()||"the car in the photo")+(c.anio?" ("+c.anio+")":"");
+    var prompt="Edit only the upholstery in this photo of a car interior ("+vehiculo+"). "+
+      "Reupholster the "+c.parte+" in "+c.material+", main colour "+c.color1+", centre/contrast colour "+c.color2+
+      ", stitching pattern "+c.patron+", thread colour "+c.hilo+
+      (c.extras&&c.extras.length?(", with these extras: "+c.extras.join(", ")):"")+". "+
+      "Keep exactly the same car interior, dashboard, steering wheel shape, seats shape, camera angle, framing and lighting. "+
+      "Do not change the car model, do not add people, text, logos or watermarks. Photorealistic result, like a professional upholstery workshop finish.";
+    if(idea) prompt+=" Client wishes in their own words: "+String(idea).slice(0,500);
+    return prompt;
+  }
+
+  function construirWhatsApp(c){
+    var lineas=["Hola Manuel, he diseñado mi tapizado en la web de Schön Autos y quiero presupuesto sin compromiso.",
+      "Vehículo: "+((c.marca+" "+c.modelo).trim()||"sin indicar")+(c.anio?" ("+c.anio+")":""),
+      "Qué tapizar: "+c.parte,
+      "Material: "+c.material,
+      "Color principal: "+c.color1,
+      "Color del centro/contraste: "+c.color2,
+      "Patrón de costura: "+c.patron,
+      "Color de hilo: "+c.hilo,
+      "Extras: "+(c.extras&&c.extras.length?c.extras.join(", "):"ninguno"),
+      "¿Me puedes dar precio y plazo? Gracias."];
+    return "https://wa.me/34658445225?text="+encodeURIComponent(lineas.join("\n"));
+  }
+
+  if(typeof module!=="undefined"&&module.exports){
+    module.exports={DATOS:DATOS,normalizar:normalizar,parsearIdea:parsearIdea,vistaParaAngulo:vistaParaAngulo,construirWhatsApp:construirWhatsApp,construirPromptIA:construirPromptIA,IA_ENDPOINT:IA_ENDPOINT,IA_INTENTOS_DIA:IA_INTENTOS_DIA};
+  }
+  if(typeof document==="undefined") return;
+
   function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:"";}
-  function txt(id){var el=document.getElementById(id);return el?el.value.trim():"";}
+  function el(id){return document.getElementById(id);}
   function all(sel){return Array.prototype.slice.call(document.querySelectorAll(sel));}
+  function marcarRadio(name,valor){
+    all('input[name="'+name+'"]').forEach(function(e){e.checked=(e.value===valor);});
+  }
+
+  var selMarca=el("cfg-marca"),selModelo=el("cfg-modelo"),selAnio=el("cfg-anio"),busca=el("cfg-busca-marca");
+  var marcasOrdenadas=Object.keys(DATOS).sort(function(a,b){return a.localeCompare(b,"es");});
+
+  function poblarMarcas(filtro){
+    var actual=selMarca.value;
+    var f=normalizar(filtro||"");
+    selMarca.innerHTML="";
+    var ph=document.createElement("option");ph.value="";ph.textContent="Elige una marca";selMarca.appendChild(ph);
+    marcasOrdenadas.forEach(function(marca){
+      if(f && normalizar(marca).indexOf(f)<0) return;
+      var op=document.createElement("option");op.value=marca;op.textContent=marca;selMarca.appendChild(op);
+    });
+    var otra=document.createElement("option");otra.value="__otra__";otra.textContent="Otra marca";selMarca.appendChild(otra);
+    if(actual && Array.prototype.some.call(selMarca.options,function(o){return o.value===actual;})) selMarca.value=actual;
+  }
+  function poblarModelos(marca,seleccionado){
+    selModelo.innerHTML="";
+    if(!marca){
+      var ph=document.createElement("option");ph.value="";ph.textContent="Primero elige la marca";selModelo.appendChild(ph);
+      selModelo.disabled=true;return;
+    }
+    selModelo.disabled=false;
+    var ph2=document.createElement("option");ph2.value="";ph2.textContent=marca==="__otra__"?"Elige o escribe tu modelo":"Elige un modelo de "+marca;selModelo.appendChild(ph2);
+    (DATOS[marca]||[]).forEach(function(modelo){
+      var op=document.createElement("option");op.value=modelo;op.textContent=modelo;selModelo.appendChild(op);
+    });
+    var otro=document.createElement("option");otro.value="__otro__";otro.textContent="Otro modelo";selModelo.appendChild(otro);
+    if(seleccionado) selModelo.value=seleccionado;
+  }
+  function poblarAnios(){
+    var ph=document.createElement("option");ph.value="";ph.textContent="Sin indicar";selAnio.appendChild(ph);
+    for(var y=2026;y>=1990;y--){
+      var op=document.createElement("option");op.value=String(y);op.textContent=String(y);selAnio.appendChild(op);
+    }
+    var clasico=document.createElement("option");clasico.value="Clásico / anterior a 1990";clasico.textContent="Clásico / anterior a 1990";selAnio.appendChild(clasico);
+  }
+  function vehiculo(){
+    var marca=selMarca.value==="__otra__"?el("cfg-otra-marca").value.trim():selMarca.value;
+    var modelo=selModelo.value==="__otro__"?el("cfg-otro-modelo").value.trim():selModelo.value;
+    return {marca:marca||"",modelo:modelo||"",anio:selAnio.value||""};
+  }
+  function refrescarOtros(){
+    var otraMarca=selMarca.value==="__otra__";
+    var otroModelo=selModelo.value==="__otro__"||otraMarca;
+    el("cfg-otros").hidden=!(otraMarca||otroModelo);
+    el("cfg-otra-marca-wrap").hidden=!otraMarca;
+    el("cfg-otro-modelo-wrap").hidden=!otroModelo;
+    if(otraMarca && selModelo.value!=="__otro__") selModelo.value="__otro__";
+  }
+
+  var angulo=0;
+  function aplicarGiro(grados,sincronizar){
+    var v=vistaParaAngulo(grados);
+    angulo=v.angulo;
+    var transform="translate("+(280+v.desplazamientoX)+" 180) skewX("+v.inclinacion.toFixed(2)+") scale("+v.escalaX.toFixed(3)+" 1) translate(-280 -180)";
+    ["pv-coche","pv-moto"].forEach(function(id){
+      var g=el(id);if(g){g.setAttribute("transform",transform);g.style.opacity=v.opacidadInterior.toFixed(3);}
+    });
+    var detalle=el("pv-detalle");if(detalle) detalle.setAttribute("opacity",v.opacidadDetalle.toFixed(3));
+    el("cfg-angle-badge").textContent=v.angulo+"° · "+v.etiqueta;
+    el("cfg-giro-vista").textContent=v.descripcion+" — arrastra la imagen o usa el deslizador";
+    if(sincronizar!==false) el("cfg-giro").value=String(v.angulo);
+    return v;
+  }
+  function girarUnaVuelta(){
+    if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){aplicarGiro(angulo+35);return;}
+    var inicio=null,desde=angulo;
+    function paso(t){
+      if(!inicio) inicio=t;
+      var p=Math.min(1,(t-inicio)/1100);
+      aplicarGiro(desde+360*(1-Math.pow(1-p,3)));
+      if(p<1) requestAnimationFrame(paso);
+    }
+    requestAnimationFrame(paso);
+  }
+
+  function obtenerConfiguracion(){
+    var v=vehiculo();
+    return {marca:v.marca,modelo:v.modelo,anio:v.anio,parte:val("cfg-parte"),material:val("cfg-material"),
+      color1:val("cfg-color1"),color2:val("cfg-color2"),patron:val("cfg-patron"),hilo:val("cfg-hilo"),
+      extras:all('input[name="cfg-extra"]:checked').map(function(e){return e.value;})};
+  }
   function actualizar(){
-    var marca=txt("cfg-marca"),modelo=txt("cfg-modelo"),anio=txt("cfg-anio");
+    var v=vehiculo();
     var parte=val("cfg-parte"),material=val("cfg-material");
     var c1=val("cfg-color1"),c2=val("cfg-color2");
     var patron=val("cfg-patron"),hilo=val("cfg-hilo");
@@ -624,45 +1021,221 @@
     var hex1=COLORES[c1]||"#1b1b1e",hex2=COLORES[c2]||"#8a4b21",hexHilo=HILOS[hilo]||"#d4a92c";
     all(".pv-main").forEach(function(e){e.setAttribute("fill",hex1);});
     all(".pv-center").forEach(function(e){e.setAttribute("fill",hex2);});
-    var techo=document.getElementById("pv-techo"); if(techo) techo.setAttribute("fill",hex1);
-    var aro=document.querySelector(".pv-volante-aro"); if(aro) aro.setAttribute("stroke",hex1);
+    var techo=el("pv-techo");if(techo)techo.setAttribute("fill",hex1);
+    var aro=document.querySelector(".pv-volante-aro");if(aro)aro.setAttribute("stroke",hex1);
     all(".pv-patron").forEach(function(e){e.setAttribute("fill",PATRONES[patron]||"none");});
     all(".cfg-pat-linea").forEach(function(e){e.setAttribute("stroke",hexHilo);});
     all(".pv-costura").forEach(function(e){e.setAttribute("stroke",hexHilo);});
     var textura="none";
-    if(material==="Cuero perforado") textura="url(#cfg-tex-puntos)";
-    else if(material==="Tela") textura="url(#cfg-tex-tela)";
+    if(material==="Cuero perforado")textura="url(#cfg-tex-puntos)";
+    else if(material==="Tela")textura="url(#cfg-tex-tela)";
     all(".pv-textura").forEach(function(e){e.setAttribute("fill",textura);});
     var mate=(material==="Alcántara / microfibra"||material==="Tela");
     all(".pv-brillo").forEach(function(e){e.style.opacity=mate?"0.25":"1";});
     var esMoto=(parte==="Asiento de moto");
-    document.getElementById("pv-coche").style.display=esMoto?"none":"";
-    document.getElementById("pv-moto").style.display=esMoto?"":"none";
+    el("pv-coche").style.display=esMoto?"none":"";
+    el("pv-moto").style.display=esMoto?"":"none";
     var bordado=extras.indexOf("Bordado con nombre/logo en reposacabezas")>=0;
     all(".pv-bordado").forEach(function(e){
-      e.textContent=(marca||modelo)?(marca+" "+modelo).trim():"Tu nombre";
+      e.textContent=(v.marca||v.modelo)?(v.marca+" "+v.modelo).trim():"Tu nombre";
       e.setAttribute("fill",hexHilo);
       e.style.display=bordado?"":"none";
     });
-    var vehiculo=((marca+" "+modelo).trim()||(esMoto?"Tu moto":"Tu coche"))+(anio?" · "+anio:"");
-    document.getElementById("pv-placa").textContent=vehiculo;
-    var resumen="<strong>"+vehiculo+"</strong> — "+parte.toLowerCase()+" en "+material.toLowerCase()+", "+c1.toLowerCase()+" con centro "+c2.toLowerCase()+", patrón "+patron.toLowerCase()+" e hilo "+hilo.toLowerCase()+".";
-    if(extras.length) resumen+=" Extras: "+extras.join(", ").toLowerCase()+".";
-    document.getElementById("cfg-resumen").innerHTML=resumen;
-    var lineas=["Hola Manuel, he diseñado mi tapizado en la web de Schön Autos y quiero presupuesto sin compromiso.",
-      "Vehículo: "+((marca+" "+modelo).trim()||"sin indicar")+(anio?" ("+anio+")":""),
-      "Qué tapizar: "+parte,
-      "Material: "+material,
-      "Color principal: "+c1,
-      "Color del centro/contraste: "+c2,
-      "Patrón de costura: "+patron,
-      "Color de hilo: "+hilo,
-      "Extras: "+(extras.length?extras.join(", "):"ninguno"),
-      "¿Me puedes dar precio y plazo? Gracias."];
-    document.getElementById("cfg-wa").href="https://wa.me/34658445225?text="+encodeURIComponent(lineas.join("\n"));
+    var nombre=((v.marca+" "+v.modelo).trim()||(esMoto?"Tu moto":"Tu coche"))+(v.anio?" · "+v.anio:"");
+    el("pv-placa").textContent=nombre;
+    var resumen="<strong></strong> — "+parte.toLowerCase()+" en "+material.toLowerCase()+", "+c1.toLowerCase()+" con centro "+c2.toLowerCase()+", patrón "+patron.toLowerCase()+" e hilo "+hilo.toLowerCase()+".";
+    if(extras.length)resumen+=" Extras: "+extras.join(", ").toLowerCase()+".";
+    var resumenEl=el("cfg-resumen");
+    resumenEl.innerHTML=resumen;
+    resumenEl.querySelector("strong").textContent=nombre;
+    el("cfg-wa").href=construirWhatsApp({marca:v.marca,modelo:v.modelo,anio:v.anio,parte:parte,material:material,color1:c1,color2:c2,patron:patron,hilo:hilo,extras:extras});
   }
-  var form=document.getElementById("cfg-form");
+
+  function mensajeChat(texto,clase){
+    var div=document.createElement("div");
+    div.className="cfg-msg "+clase;
+    div.textContent=texto;
+    var chat=el("cfg-chat");
+    chat.appendChild(div);
+    chat.scrollTop=chat.scrollHeight;
+    return div;
+  }
+  function aplicarIdea(){
+    var texto=el("cfg-idea").value.trim();
+    if(!texto){
+      mensajeChat("Escríbeme tu idea con tus palabras, por ejemplo: «Asientos de cuero burdeos con rombos e hilo dorado».","cfg-msg-asistente");
+      return;
+    }
+    mensajeChat(texto,"cfg-msg-cliente");
+    var r=parsearIdea(texto);
+    if(r.marca){
+      busca.value="";poblarMarcas("");
+      selMarca.value=r.marca;
+      poblarModelos(r.marca,r.modelo||"");
+    }
+    if(r.anio) selAnio.value=r.anio;
+    if(r.parte) marcarRadio("cfg-parte",r.parte);
+    if(r.material) marcarRadio("cfg-material",r.material);
+    if(r.color1) marcarRadio("cfg-color1",r.color1);
+    if(r.color2) marcarRadio("cfg-color2",r.color2);
+    if(r.patron) marcarRadio("cfg-patron",r.patron);
+    if(r.hilo) marcarRadio("cfg-hilo",r.hilo);
+    r.extras.forEach(function(extra){
+      all('input[name="cfg-extra"]').forEach(function(e){if(e.value===extra)e.checked=true;});
+    });
+    refrescarOtros();
+    actualizar();
+    if(r.entendido.length){
+      mensajeChat("Hecho. He aplicado: "+r.entendido.join(", ")+". Gira la vista para verlo por todos lados y ajusta lo que quieras con los controles.","cfg-msg-asistente");
+      girarUnaVuelta();
+    }else{
+      mensajeChat("No he entendido esa idea todavía. Prueba a decirme el coche, el material y un color, por ejemplo: «Mi Golf con asientos de cuero negro e hilo rojo».","cfg-msg-asistente");
+    }
+  }
+
+  poblarMarcas("");
+  poblarModelos("");
+  poblarAnios();
+  selMarca.addEventListener("change",function(){poblarModelos(selMarca.value,"");refrescarOtros();actualizar();});
+  selModelo.addEventListener("change",function(){refrescarOtros();actualizar();});
+  busca.addEventListener("input",function(){poblarMarcas(busca.value);});
+  var form=el("cfg-form");
   if(form){form.addEventListener("input",actualizar);form.addEventListener("change",actualizar);form.addEventListener("submit",function(e){e.preventDefault();});}
+  el("cfg-aplicar").addEventListener("click",aplicarIdea);
+  all(".cfg-example").forEach(function(btn){
+    btn.addEventListener("click",function(){el("cfg-idea").value=btn.textContent.trim();aplicarIdea();});
+  });
+
+  // Giro 360: arrastrar sobre la vista o usar el deslizador
+  var stage=el("cfg-stage"),arrastrando=false,ultimaX=0;
+  stage.addEventListener("pointerdown",function(e){arrastrando=true;ultimaX=e.clientX;stage.setPointerCapture(e.pointerId);});
+  stage.addEventListener("pointermove",function(e){
+    if(!arrastrando)return;
+    var dx=e.clientX-ultimaX;ultimaX=e.clientX;
+    aplicarGiro(angulo+dx*0.7);
+  });
+  ["pointerup","pointercancel"].forEach(function(ev){stage.addEventListener(ev,function(){arrastrando=false;});});
+  el("cfg-giro").addEventListener("input",function(e){aplicarGiro(Number(e.target.value),false);});
+
+  // Foto del cliente: solo en su navegador, con arrastre y zoom
+  var fotoUrl=null,fotoX=0,fotoY=0,fotoZoom=1,fotoArrastrando=false,fotoUltimaX=0,fotoUltimaY=0;
+  function pintarFoto(){
+    el("cfg-foto-img").style.transform="translate("+fotoX+"px,"+fotoY+"px) scale("+fotoZoom+")";
+  }
+  el("cfg-foto").addEventListener("change",function(e){
+    var file=e.target.files&&e.target.files[0];
+    if(!file)return;
+    if(fotoUrl)URL.revokeObjectURL(fotoUrl);
+    fotoUrl=URL.createObjectURL(file);
+    el("cfg-foto-img").src=fotoUrl;
+    el("cfg-foto-vista").hidden=false;
+    el("cfg-foto-tools").hidden=false;
+    fotoX=0;fotoY=0;fotoZoom=1;el("cfg-foto-zoom").value="1";pintarFoto();
+  });
+  var fotoVista=el("cfg-foto-vista");
+  fotoVista.addEventListener("pointerdown",function(e){fotoArrastrando=true;fotoUltimaX=e.clientX;fotoUltimaY=e.clientY;fotoVista.setPointerCapture(e.pointerId);});
+  fotoVista.addEventListener("pointermove",function(e){
+    if(!fotoArrastrando)return;
+    fotoX+=e.clientX-fotoUltimaX;fotoY+=e.clientY-fotoUltimaY;
+    fotoUltimaX=e.clientX;fotoUltimaY=e.clientY;pintarFoto();
+  });
+  ["pointerup","pointercancel"].forEach(function(ev){fotoVista.addEventListener(ev,function(){fotoArrastrando=false;});});
+  el("cfg-foto-zoom").addEventListener("input",function(e){fotoZoom=Number(e.target.value);pintarFoto();});
+  el("cfg-foto-quitar").addEventListener("click",function(){
+    if(fotoUrl)URL.revokeObjectURL(fotoUrl);
+    fotoUrl=null;el("cfg-foto").value="";el("cfg-foto-img").removeAttribute("src");
+    el("cfg-foto-vista").hidden=true;el("cfg-foto-tools").hidden=true;
+  });
+
+
+  // ---------- Verlo en tu coche (edición de imagen en servidor) ----------
+  var iaFotoDataUrl=null,iaFotoMime="";
+  function iaIntentosHoy(){
+    try{
+      var hoy=new Date().toISOString().slice(0,10);
+      var guardado=JSON.parse(localStorage.getItem("cfg-ia-intentos")||"{}");
+      return guardado.fecha===hoy?(guardado.n||0):0;
+    }catch(e){return 0;}
+  }
+  function iaRegistrarIntento(){
+    try{
+      var hoy=new Date().toISOString().slice(0,10);
+      localStorage.setItem("cfg-ia-intentos",JSON.stringify({fecha:hoy,n:iaIntentosHoy()+1}));
+    }catch(e){}
+    iaPintarIntentos();
+  }
+  function iaPintarIntentos(){
+    var quedan=Math.max(0,IA_INTENTOS_DIA-iaIntentosHoy());
+    el("cfg-ia-intentos").textContent="Intentos gratuitos hoy en este dispositivo: te quedan "+quedan+" de "+IA_INTENTOS_DIA+" (límite orientativo de salvaguarda).";
+  }
+  function iaEstado(texto){el("cfg-ia-estado").textContent=texto;}
+  el("cfg-foto").addEventListener("change",function(e){
+    var file=e.target.files&&e.target.files[0];
+    if(!file){iaFotoDataUrl=null;return;}
+    iaFotoMime=file.type||"image/jpeg";
+    var lector=new FileReader();
+    lector.onload=function(){iaFotoDataUrl=lector.result;iaEstado("Foto lista. Revisa tu diseño, acepta el aviso y pulsa «Generar vista en mi coche».");};
+    lector.readAsDataURL(file);
+  });
+  el("cfg-compare-range").addEventListener("input",function(e){
+    var v=Number(e.target.value);
+    el("cfg-despues").style.clipPath="inset(0 0 0 "+v+"%)";
+    el("cfg-compare-linea").style.left=v+"%";
+  });
+  el("cfg-ia-generar").addEventListener("click",function(){
+    var boton=el("cfg-ia-generar");
+    if(!iaFotoDataUrl){iaEstado("Primero sube una foto de tu interior con el botón de arriba.");return;}
+    if(!el("cfg-ia-privacidad").checked){iaEstado("Acepta el aviso de privacidad para poder enviar tu foto al servicio de edición.");return;}
+    if(!IA_ENDPOINT){
+      iaEstado("Esta función se activará en breve en el taller. Mientras tanto, envía tu diseño por WhatsApp con el botón verde y te lo preparamos nosotros.");
+      return;
+    }
+    if(iaIntentosHoy()>=IA_INTENTOS_DIA){
+      iaEstado("Has llegado al límite de intentos gratuitos de hoy en este dispositivo. Envíanos tu diseño por WhatsApp y lo vemos en el taller.");
+      return;
+    }
+    var config=obtenerConfiguracion();
+    var idea=el("cfg-idea").value.trim();
+    boton.disabled=true;
+    iaEstado("Generando la vista en tu coche… puede tardar unos segundos.");
+    iaRegistrarIntento();
+    // Contrato con el servidor: JSON {imageBase64, mimeType, config, prompt}
+    // Respuesta esperada: {imageUrl} o {imageBase64, mimeType}
+    fetch(IA_ENDPOINT,{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({
+        imageBase64:String(iaFotoDataUrl).split(",")[1]||"",
+        mimeType:iaFotoMime,
+        config:config,
+        prompt:construirPromptIA(config,idea)
+      })
+    }).then(function(res){
+      return res.json().then(function(data){
+        if(!res.ok) throw new Error((data&&data.error)||"El servicio no ha podido generar la imagen.");
+        return data;
+      });
+    }).then(function(data){
+      var src=data.imageUrl||(data.imageBase64?("data:"+(data.mimeType||"image/png")+";base64,"+data.imageBase64):"");
+      if(!src) throw new Error("El servicio no ha devuelto ninguna imagen.");
+      el("cfg-antes").src=iaFotoDataUrl;
+      el("cfg-despues").src=src;
+      el("cfg-compare").hidden=false;
+      el("cfg-compare-range").hidden=false;
+      el("cfg-compare-range").value="50";
+      el("cfg-despues").style.clipPath="inset(0 0 0 50%)";
+      el("cfg-compare-linea").style.left="50%";
+      var descargar=el("cfg-ia-descargar");
+      descargar.href=src;descargar.hidden=false;
+      iaEstado("Listo. Mueve el deslizador para comparar el antes y el después. Si te gusta, descárgala o envíanos tu diseño por WhatsApp.");
+    }).catch(function(err){
+      iaEstado("No se ha podido generar: "+err.message+" Puedes reintentarlo o enviarnos tu diseño por WhatsApp.");
+    }).then(function(){boton.disabled=false;});
+  });
+  iaPintarIntentos();
+
+  refrescarOtros();
+  aplicarGiro(0);
   actualizar();
 })();
 </script>
